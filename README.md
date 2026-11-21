@@ -9,12 +9,12 @@ Free Indian school previous-year and sample question papers for Classes 6–10.
 
 ## Summary Counts
 
-| Board | Total Files |
-|-------|-------------|
-| CBSE  | 54 |
-| ICSE  | 0 |
-| IB    | 0 |
-| **Total** | **54** |
+| Board | Class | Total Files |
+|-------|-------|-------------|
+| CBSE  | 10    | 54 |
+| ICSE  | 10    | 8  |
+| IB    | —     | 0  |
+| **Total** |   | **62** |
 
 ## Folder Structure
 ```
@@ -31,7 +31,15 @@ CBSE/
     2024/          (sample question papers + marking schemes)
     2025/          (sample question papers + marking schemes)
 ICSE/
-  Class-10/        (no free official papers available)
+  Class-10/
+    2014/          (previous year board exam papers)
+    2015/          (previous year board exam papers)
+    2017/          (previous year board exam papers)
+    2018/          (previous year board exam papers)
+    2019/          (previous year board exam papers)
+    2020/          (previous year board exam papers)
+    2022/          (previous year board exam papers)
+    2023/          (previous year board exam papers)
 IB/
   MYP/             (no free official papers available)
 ```
@@ -54,6 +62,7 @@ IB/
 | 2019 | Social-Science | QP | [CBSE/Class-10/2019/Social-Science_QP.pdf](CBSE/Class-10/2019/Social-Science_QP.pdf) | ✓ |
 | 2019 | Science | QP | [CBSE/Class-10/2019/Science_QP.pdf](CBSE/Class-10/2019/Science_QP.pdf) | ✓ |
 | 2019 | Mathematics-Standard | QP | [CBSE/Class-10/2019/Mathematics-Standard_QP.pdf](CBSE/Class-10/2019/Mathematics-Standard_QP.pdf) | ✓ |
+| 2019 | Hindi-B | QP | [CBSE/Class-10/2019/Hindi-B_QP.pdf](CBSE/Class-10/2019/Hindi-B_QP.pdf) | ✓ |
 | 2018 | Social-Science | QP | [CBSE/Class-10/2018/Social-Science_QP.pdf](CBSE/Class-10/2018/Social-Science_QP.pdf) | ✓ |
 | 2018 | English-Lang-Lit | QP | [CBSE/Class-10/2018/English-Lang-Lit_QP.pdf](CBSE/Class-10/2018/English-Lang-Lit_QP.pdf) | ✓ |
 | 2018 | Sanskrit | QP | [CBSE/Class-10/2018/Sanskrit_QP.pdf](CBSE/Class-10/2018/Sanskrit_QP.pdf) | ✓ |
@@ -98,9 +107,18 @@ IB/
 | 2023 | English-Literature | SQP | [CBSE/Class-10/2023/English-Literature_SQP.pdf](CBSE/Class-10/2023/English-Literature_SQP.pdf) | ✓ |
 | 2023 | English-Literature | MS | [CBSE/Class-10/2023/English-Literature_MS.pdf](CBSE/Class-10/2023/English-Literature_MS.pdf) | ✓ |
 
-### ICSE
+### ICSE Class 10 — Previous Year Board Exam Papers
 
-No free official ICSE papers were available for download (see MISSING.md).
+| Year | Subject | Type | File Path | Status |
+|------|---------|------|-----------|--------|
+| 2023 | Chemistry | QP | [ICSE/Class-10/2023/Chemistry_QP.pdf](ICSE/Class-10/2023/Chemistry_QP.pdf) | ✓ |
+| 2022 | Biology | QP | [ICSE/Class-10/2022/Biology_QP.pdf](ICSE/Class-10/2022/Biology_QP.pdf) | ✓ |
+| 2020 | History & Civics | QP | [ICSE/Class-10/2020/History-Civics_QP.pdf](ICSE/Class-10/2020/History-Civics_QP.pdf) | ✓ |
+| 2019 | Physics | QP | [ICSE/Class-10/2019/Physics_QP.pdf](ICSE/Class-10/2019/Physics_QP.pdf) | ✓ |
+| 2018 | Mathematics | QP | [ICSE/Class-10/2018/Mathematics_QP.pdf](ICSE/Class-10/2018/Mathematics_QP.pdf) | ✓ |
+| 2017 | English Language | QP | [ICSE/Class-10/2017/English-Language_QP.pdf](ICSE/Class-10/2017/English-Language_QP.pdf) | ✓ |
+| 2015 | Geography | QP | [ICSE/Class-10/2015/Geography_QP.pdf](ICSE/Class-10/2015/Geography_QP.pdf) | ✓ |
+| 2014 | English Language | QP | [ICSE/Class-10/2014/English-Language_QP.pdf](ICSE/Class-10/2014/English-Language_QP.pdf) | ✓ |
 
 ### IB MYP
 
@@ -109,8 +127,8 @@ No free official IB MYP sample papers were available for download (see MISSING.m
 ## Notes
 - Only PDFs from official/free sources are included.
 - CBSE Class 10 is the only class where CBSE officially publishes sample papers and previous year question papers.
-- Previous year board exam papers (2015–2023) were sourced from aggregator sites (Byju's CDN, CollegeDekho, KollegeApply, OSWAAL) since the official cbse.gov.in site only exposes papers via ZIP files with limited year coverage.
-- ICSE specimen papers are protected by download encryption; previous year ZIPs returned 404.
+- ICSE papers sourced from public aggregators (OSWAL360, Byju's, TopperLearning) since official CISCE links are protected.
+- Previous year board exam papers (2015–2023) were sourced from aggregator sites (Byju's CDN, CollegeDekho, KollegeApply, OSWAL) since the official cbse.gov.in site only exposes papers via ZIP files with limited year coverage.
 - IB assessment materials require login and block automated access.
 - See [SOURCES.md](SOURCES.md) for original download URLs.
 - See [MISSING.md](MISSING.md) for papers that could not be found.

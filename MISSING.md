@@ -21,7 +21,7 @@ Board/class/subject combinations that were searched for but could not be found.
 | CBSE | 7 | All years | All subjects | SQP/PYQ | CBSE does not publish official sample papers or previous year papers for Class 7 |
 | CBSE | 6 | All years | All subjects | SQP/PYQ | CBSE does not publish official sample papers or previous year papers for Class 6 |
 | CBSE | 6-9 | All years | All subjects | School-Papers | Kendriya Vidyalaya (KVS) school-level papers exist but are hosted on WordPress/Blogspot pages requiring navigation through multiple pages or Google Drive links requiring authentication; no direct public PDF URLs found |
-| ICSE | 10 | All years | All subjects | PYQ/SQP | CISCE official specimen papers are wrapped in password-protected archives (download protection). Previous year paper ZIPs on cisceboard.org return 404 errors |
+| ICSE | 10 | 2015-2024 | English Literature, Hindi, Physics, Chemistry, Biology, History & Civics, Geography, Computer Applications | QP (partial coverage) | Only 8 ICSE papers found from public aggregators (OSWAL360, Byju's, TopperLearning). Many subject/year combinations remain unavailable from free sources; CISCE official links are password-protected or return 404 |
 | ICSE | 9 | All years | All subjects | SQP/PYQ | CISCE does not publish official sample papers for ICSE Class 9 |
 | ICSE | 8 | All years | All subjects | SQP/PYQ | CISCE does not publish official sample papers for ICSE Class 8 |
 | ICSE | 7 | All years | All subjects | SQP/PYQ | CISCE does not publish official sample papers for ICSE Class 7 |

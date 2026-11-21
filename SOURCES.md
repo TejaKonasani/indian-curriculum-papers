@@ -66,3 +66,16 @@ Download date for all files: 2026-11-21
 | CBSE/Class-10/2015/Science_QP.pdf | https://cdn1.byjus.com/wp-content/uploads/2017/10/CBSE-Class-10-Science-Qs-Paper-2015-Set-4.pdf | byjus.com | 2026-11-21 |
 | CBSE/Class-10/2015/Social-Science_QP.pdf | https://www.oswaal360.com/pluginfile.php/10939/mod_folder/content/0/pyp/cbse/class10/social_science/Solved%20Paper%202015.pdf | oswaal360.com | 2026-11-21 |
 | CBSE/Class-10/2015/English-Lang-Lit_QP.pdf | https://cdn1.byjus.com/wp-content/uploads/2021/01/CBSE-Class-10-English-Language-and-Literature-Previous-Year-Question-Paper-2015-Set-2-1-3.pdf | byjus.com | 2026-11-21 |
+
+## ICSE Class 10 — Previous Year Board Exam Papers (aggregators)
+
+| File Path | Original URL | Source Website | Download Date |
+|-----------|-------------|----------------|---------------|
+| ICSE/Class-10/2023/Chemistry_QP.pdf | https://www.oswaal360.com/pluginfile.php/10939/mod_folder/content/0/pyp/cisce/class10/chemistry/Solved%20Paper%202023.pdf | oswaal360.com | 2026-11-21 |
+| ICSE/Class-10/2022/Biology_QP.pdf | https://www.oswaal360.com/pluginfile.php/10939/mod_folder/content/0/pyp/cisce/class10/biology/Solved%20Paper%202022%20Sem%201.pdf | oswaal360.com | 2026-11-21 |
+| ICSE/Class-10/2020/History-Civics_QP.pdf | https://www.oswaal360.com/pluginfile.php/10939/mod_folder/content/0/pyp/cisce/class10/historyandcivics/SOlved%20Paper%202020.pdf | oswaal360.com | 2026-11-21 |
+| ICSE/Class-10/2019/Physics_QP.pdf | https://www.oswaal360.com/pluginfile.php/10939/mod_folder/content/0/pyp/cisce/class10/physics/ICSE%2010%20Phy%202019.pdf | oswaal360.com | 2026-11-21 |
+| ICSE/Class-10/2018/Mathematics_QP.pdf | https://www.oswaal360.com/pluginfile.php/10939/mod_folder/content/0/pyp/cisce/class10/mathematics/Solved%20Paper%202018.pdf | oswaal360.com | 2026-11-21 |
+| ICSE/Class-10/2017/English-Language_QP.pdf | https://images.topperlearning.com/topper/pastpapers/700002328_Topper_8_110_2_14_English_2017_question_up201706271851_1498569668_3904.pdf | topperlearning.com | 2026-11-21 |
+| ICSE/Class-10/2015/Geography_QP.pdf | https://cdn1.byjus.com/wp-content/uploads/2020/07/ICSE-Class-10-Geography-Question-Paper-Solution-2015.pdf | byjus.com | 2026-11-21 |
+| ICSE/Class-10/2014/English-Language_QP.pdf | https://images.topperlearning.com/topper/pastpapers/700001860_Topper_8_110_2_14_English_2014_question_up201607011213_1467355413_4532.pdf | topperlearning.com | 2026-11-21 |
