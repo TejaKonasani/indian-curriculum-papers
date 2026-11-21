@@ -11,10 +11,10 @@ Free Indian school previous-year and sample question papers for Classes 6–10.
 
 | Board | Total Files |
 |-------|-------------|
-| CBSE  | 42 |
+| CBSE  | 54 |
 | ICSE  | 0 |
 | IB    | 0 |
-| **Total** | **42** |
+| **Total** | **54** |
 
 ## Folder Structure
 ```
@@ -26,7 +26,7 @@ CBSE/
     2018/          (previous year board exam papers)
     2019/          (previous year board exam papers)
     2020/          (previous year board exam papers)
-    2022/          (previous year board exam papers — Term 2)
+    2022-T2/       (Term 2 papers)
     2023/          (previous year board exam papers + sample papers)
     2024/          (sample question papers + marking schemes)
     2025/          (sample question papers + marking schemes)
@@ -47,19 +47,27 @@ IB/
 | 2023 | Social-Science | QP | [CBSE/Class-10/2023/Social-Science_QP.pdf](CBSE/Class-10/2023/Social-Science_QP.pdf) | ✓ |
 | 2023 | Hindi-A | QP | [CBSE/Class-10/2023/Hindi-A_QP.pdf](CBSE/Class-10/2023/Hindi-A_QP.pdf) | ✓ |
 | 2023 | English-Literature | QP | [CBSE/Class-10/2023/English-Literature_QP.pdf](CBSE/Class-10/2023/English-Literature_QP.pdf) | ✓ |
-| 2022 | Mathematics-Standard | QP | [CBSE/Class-10/2022/Mathematics-Standard_QP.pdf](CBSE/Class-10/2022/Mathematics-Standard_QP.pdf) | ✓ |
-| 2022 | Science | QP | [CBSE/Class-10/2022/Science_QP.pdf](CBSE/Class-10/2022/Science_QP.pdf) | ✓ |
+| 2022-T2 | Maths-Basic | QP | [CBSE/Class-10/2022-T2/Maths-Basic_QP.pdf](CBSE/Class-10/2022-T2/Maths-Basic_QP.pdf) | ✓ |
+| 2020 | Social-Science | QP | [CBSE/Class-10/2020/Social-Science_QP.pdf](CBSE/Class-10/2020/Social-Science_QP.pdf) | ✓ |
 | 2020 | Mathematics-Standard | QP | [CBSE/Class-10/2020/Mathematics-Standard_QP.pdf](CBSE/Class-10/2020/Mathematics-Standard_QP.pdf) | ✓ |
 | 2020 | Science | QP | [CBSE/Class-10/2020/Science_QP.pdf](CBSE/Class-10/2020/Science_QP.pdf) | ✓ |
-| 2019 | Mathematics-Standard | QP | [CBSE/Class-10/2019/Mathematics-Standard_QP.pdf](CBSE/Class-10/2019/Mathematics-Standard_QP.pdf) | ✓ |
+| 2019 | Social-Science | QP | [CBSE/Class-10/2019/Social-Science_QP.pdf](CBSE/Class-10/2019/Social-Science_QP.pdf) | ✓ |
 | 2019 | Science | QP | [CBSE/Class-10/2019/Science_QP.pdf](CBSE/Class-10/2019/Science_QP.pdf) | ✓ |
+| 2019 | Mathematics-Standard | QP | [CBSE/Class-10/2019/Mathematics-Standard_QP.pdf](CBSE/Class-10/2019/Mathematics-Standard_QP.pdf) | ✓ |
+| 2018 | Social-Science | QP | [CBSE/Class-10/2018/Social-Science_QP.pdf](CBSE/Class-10/2018/Social-Science_QP.pdf) | ✓ |
+| 2018 | English-Lang-Lit | QP | [CBSE/Class-10/2018/English-Lang-Lit_QP.pdf](CBSE/Class-10/2018/English-Lang-Lit_QP.pdf) | ✓ |
+| 2018 | Sanskrit | QP | [CBSE/Class-10/2018/Sanskrit_QP.pdf](CBSE/Class-10/2018/Sanskrit_QP.pdf) | ✓ |
 | 2018 | Mathematics-Standard | QP | [CBSE/Class-10/2018/Mathematics-Standard_QP.pdf](CBSE/Class-10/2018/Mathematics-Standard_QP.pdf) | ✓ |
 | 2018 | Science | QP | [CBSE/Class-10/2018/Science_QP.pdf](CBSE/Class-10/2018/Science_QP.pdf) | ✓ |
-| 2018 | Social-Science | QP | [CBSE/Class-10/2018/Social-Science_QP.pdf](CBSE/Class-10/2018/Social-Science_QP.pdf) | ✓ |
+| 2017 | Social-Science | QP | [CBSE/Class-10/2017/Social-Science_QP.pdf](CBSE/Class-10/2017/Social-Science_QP.pdf) | ✓ |
+| 2017 | English-Lang-Lit | QP | [CBSE/Class-10/2017/English-Lang-Lit_QP.pdf](CBSE/Class-10/2017/English-Lang-Lit_QP.pdf) | ✓ |
 | 2017 | Mathematics-Standard | QP | [CBSE/Class-10/2017/Mathematics-Standard_QP.pdf](CBSE/Class-10/2017/Mathematics-Standard_QP.pdf) | ✓ |
 | 2017 | Science | QP | [CBSE/Class-10/2017/Science_QP.pdf](CBSE/Class-10/2017/Science_QP.pdf) | ✓ |
+| 2016 | Social-Science | QP | [CBSE/Class-10/2016/Social-Science_QP.pdf](CBSE/Class-10/2016/Social-Science_QP.pdf) | ✓ |
 | 2016 | Mathematics-Standard | QP | [CBSE/Class-10/2016/Mathematics-Standard_QP.pdf](CBSE/Class-10/2016/Mathematics-Standard_QP.pdf) | ✓ |
 | 2016 | Science | QP | [CBSE/Class-10/2016/Science_QP.pdf](CBSE/Class-10/2016/Science_QP.pdf) | ✓ |
+| 2015 | Social-Science | QP | [CBSE/Class-10/2015/Social-Science_QP.pdf](CBSE/Class-10/2015/Social-Science_QP.pdf) | ✓ |
+| 2015 | English-Lang-Lit | QP | [CBSE/Class-10/2015/English-Lang-Lit_QP.pdf](CBSE/Class-10/2015/English-Lang-Lit_QP.pdf) | ✓ |
 | 2015 | Mathematics-Standard | QP | [CBSE/Class-10/2015/Mathematics-Standard_QP.pdf](CBSE/Class-10/2015/Mathematics-Standard_QP.pdf) | ✓ |
 | 2015 | Science | QP | [CBSE/Class-10/2015/Science_QP.pdf](CBSE/Class-10/2015/Science_QP.pdf) | ✓ |
 
@@ -101,7 +109,7 @@ No free official IB MYP sample papers were available for download (see MISSING.m
 ## Notes
 - Only PDFs from official/free sources are included.
 - CBSE Class 10 is the only class where CBSE officially publishes sample papers and previous year question papers.
-- Previous year board exam papers (2015–2023) were sourced from aggregator sites (Byju's CDN, CollegeDekho, KollegeApply) since the official cbse.gov.in site only exposes papers via ZIP files with limited year coverage.
+- Previous year board exam papers (2015–2023) were sourced from aggregator sites (Byju's CDN, CollegeDekho, KollegeApply, OSWAAL) since the official cbse.gov.in site only exposes papers via ZIP files with limited year coverage.
 - ICSE specimen papers are protected by download encryption; previous year ZIPs returned 404.
 - IB assessment materials require login and block automated access.
 - See [SOURCES.md](SOURCES.md) for original download URLs.

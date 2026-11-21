@@ -5,6 +5,11 @@ Board/class/subject combinations that were searched for but could not be found.
 | Board | Class | Year | Subject | Type | Reason |
 |-------|-------|------|---------|------|--------|
 | CBSE | 10 | 2021 | All subjects | QP | CBSE conducted Term-1 (MCQ) and Term-2 exams in 2021-22; Term-1 papers are not publicly released by CBSE, and Term-2 papers were not available from free sources searched |
+| CBSE | 10 | 2016 | English-Lang-Lit | QP (board exam) | Only sample paper + marking scheme available from cbseacademic.nic.in; actual board exam paper not freely available from public aggregators searched |
+| CBSE | 10 | 2017 | Hindi-A | QP (board exam) | Not available from free public aggregators searched |
+| CBSE | 10 | 2018 | Hindi-A | QP (board exam) | Not available from free public aggregators searched |
+| CBSE | 10 | 2019 | Hindi-A | QP (board exam) | Only Hindi B found from public aggregators; Hindi A board paper not freely available |
+| CBSE | 10 | 2020 | Hindi-A | QP (board exam) | Not available from free public aggregators searched |
 | CBSE | 10 | 2024 | English-Literature | QP (board exam) | Only sample paper + marking scheme available from cbseacademic.nic.in; actual board exam paper not freely available |
 | CBSE | 10 | 2025 | English-Literature | QP (board exam) | Only sample paper + marking scheme available from cbseacademic.nic.in; actual board exam paper not freely available |
 | CBSE | 10 | 2025 | Mathematics-Standard | QP (board exam) | Only sample paper + marking scheme available from cbseacademic.nic.in; actual board exam paper not freely available |
