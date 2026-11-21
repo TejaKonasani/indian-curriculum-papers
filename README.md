@@ -11,14 +11,14 @@ Free Indian school previous-year and sample question papers for Classes 6–10.
 
 | Board | Class | Total Files |
 |-------|-------|-------------|
-| CBSE  | 10    | 54 |
+| CBSE  | 10    | 61 |
 | CBSE  | 6     | 2  |
 | CBSE  | 7     | 2  |
 | CBSE  | 8     | 1  |
 | CBSE  | 9     | 6  |
 | ICSE  | 10    | 8  |
 | IB    | —     | 0  |
-| **Total** |   | **73** |
+| **Total** |   | **80** |
 
 ## Folder Structure
 ```
@@ -34,6 +34,7 @@ CBSE/
     2023/          (previous year board exam papers + sample papers)
     2024/          (sample question papers + marking schemes)
     2025/          (sample question papers + marking schemes)
+    2026/          (sample question papers)
   Class-6/
     School-Papers/
       2018-19/     (question banks)
@@ -127,6 +128,13 @@ IB/
 | 2024 | Hindi-A | MS | [CBSE/Class-10/2024/Hindi-A_MS.pdf](CBSE/Class-10/2024/Hindi-A_MS.pdf) | ✓ |
 | 2023 | English-Literature | SQP | [CBSE/Class-10/2023/English-Literature_SQP.pdf](CBSE/Class-10/2023/English-Literature_SQP.pdf) | ✓ |
 | 2023 | English-Literature | MS | [CBSE/Class-10/2023/English-Literature_MS.pdf](CBSE/Class-10/2023/English-Literature_MS.pdf) | ✓ |
+| 2025 | Hindi-A | SQP | [CBSE/Class-10/2025/HindiCourseA_SQP.pdf](CBSE/Class-10/2025/HindiCourseA_SQP.pdf) | ✓ |
+| 2025 | Hindi-A | MS | [CBSE/Class-10/2025/HindiCourseA_MS.pdf](CBSE/Class-10/2025/HindiCourseA_MS.pdf) | ✓ |
+| 2025 | English-Language-Literature | SQP | [CBSE/Class-10/2025/EnglishL_SQP.pdf](CBSE/Class-10/2025/EnglishL_SQP.pdf) | ✓ |
+| 2025 | English-Language-Literature | MS | [CBSE/Class-10/2025/EnglishL_MS.pdf](CBSE/Class-10/2025/EnglishL_MS.pdf) | ✓ |
+| 2025 | Computer Application | SQP | [CBSE/Class-10/2025/ComputerApplication_SQP.pdf](CBSE/Class-10/2025/ComputerApplication_SQP.pdf) | ✓ |
+| 2025 | Computer Application | MS | [CBSE/Class-10/2025/ComputerApplication_MS.pdf](CBSE/Class-10/2025/ComputerApplication_MS.pdf) | ✓ |
+| 2026 | Computer Application | SQP | [CBSE/Class-10/2026/ComputerApplication_SQP.pdf](CBSE/Class-10/2026/ComputerApplication_SQP.pdf) | ✓ |
 
 ### CBSE Class 6 — School-Level Papers
 
