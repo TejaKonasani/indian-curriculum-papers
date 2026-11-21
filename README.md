@@ -12,10 +12,13 @@ Free Indian school previous-year and sample question papers for Classes 6–10.
 | Board | Class | Total Files |
 |-------|-------|-------------|
 | CBSE  | 10    | 54 |
-| CBSE  | 9     | 3  |
+| CBSE  | 6     | 2  |
+| CBSE  | 7     | 2  |
+| CBSE  | 8     | 1  |
+| CBSE  | 9     | 6  |
 | ICSE  | 10    | 8  |
 | IB    | —     | 0  |
-| **Total** |   | **65** |
+| **Total** |   | **73** |
 
 ## Folder Structure
 ```
@@ -31,8 +34,21 @@ CBSE/
     2023/          (previous year board exam papers + sample papers)
     2024/          (sample question papers + marking schemes)
     2025/          (sample question papers + marking schemes)
+  Class-6/
+    School-Papers/
+      2018-19/     (question banks)
+      2025-26/     (half-yearly papers)
+  Class-7/
+    School-Papers/
+      2017-18/     (sample papers)
+      2018-19/     (question banks)
+  Class-8/
+    School-Papers/
+      2018-19/     (question banks)
   Class-9/
-    School-Papers/ (school-level annual/half-yearly papers)
+    School-Papers/
+      2015-16/     (worksheets)
+      2018-19/     (sample papers)
       2023/        (sample papers)
       2023-24/     (session-ending exam papers)
 ICSE/
@@ -112,13 +128,35 @@ IB/
 | 2023 | English-Literature | SQP | [CBSE/Class-10/2023/English-Literature_SQP.pdf](CBSE/Class-10/2023/English-Literature_SQP.pdf) | ✓ |
 | 2023 | English-Literature | MS | [CBSE/Class-10/2023/English-Literature_MS.pdf](CBSE/Class-10/2023/English-Literature_MS.pdf) | ✓ |
 
+### CBSE Class 6 — School-Level Papers
+
+| Year | Subject | Type | File Path | Source | Status |
+|------|---------|------|-----------|--------|--------|
+| 2018-19 | Mathematics | Question Bank | [CBSE/Class-6/School-Papers/2018-19/Mathematics_QuestionBank.pdf](CBSE/Class-6/School-Papers/2018-19/Mathematics_QuestionBank.pdf) | KVS (kumarsir34) | ✓ |
+| 2025-26 | Science | Half-Yearly QP | [CBSE/Class-6/School-Papers/2025-26/Science_HalfYearly_QP.pdf](CBSE/Class-6/School-Papers/2025-26/Science_HalfYearly_QP.pdf) | KVS (S3waas gov) | ✓ |
+
+### CBSE Class 7 — School-Level Papers
+
+| Year | Subject | Type | File Path | Source | Status |
+|------|---------|------|-----------|--------|--------|
+| 2017-18 | Science | Sample QP | [CBSE/Class-7/School-Papers/2017-18/Science_Sample_QP.pdf](CBSE/Class-7/School-Papers/2017-18/Science_Sample_QP.pdf) | KVS Hyderabad (kumarsir34) | ✓ |
+| 2018-19 | Mathematics | Question Bank | [CBSE/Class-7/School-Papers/2018-19/Mathematics_QuestionBank.pdf](CBSE/Class-7/School-Papers/2018-19/Mathematics_QuestionBank.pdf) | KVS (kumarsir34) | ✓ |
+
+### CBSE Class 8 — School-Level Papers
+
+| Year | Subject | Type | File Path | Source | Status |
+|------|---------|------|-----------|--------|--------|
+| 2018-19 | Mathematics | Question Bank | [CBSE/Class-8/School-Papers/2018-19/Mathematics_QuestionBank.pdf](CBSE/Class-8/School-Papers/2018-19/Mathematics_QuestionBank.pdf) | KVS (kumarsir34) | ✓ |
+
 ### CBSE Class 9 — School-Level Papers
 
 | Year | Subject | Type | File Path | Source | Status |
 |------|---------|------|-----------|--------|--------|
-| 2023-24 | Science | QP | [CBSE/Class-9/School-Papers/2023-24/Science_QP.pdf](CBSE/Class-9/School-Papers/2023-24/Science_QP.pdf) | KVS Lucknow Region | ✓ |
-| 2023-24 | Mathematics | QP | [CBSE/Class-9/School-Papers/2023-24/Mathematics_QP.pdf](CBSE/Class-9/School-Papers/2023-24/Mathematics_QP.pdf) | edudel DoE (Delhi) | ✓ |
+| 2015-16 | Mathematics | Worksheet | [CBSE/Class-9/School-Papers/2015-16/Mathematics_Worksheet_QP.pdf](CBSE/Class-9/School-Papers/2015-16/Mathematics_Worksheet_QP.pdf) | edudel.nic.in (Delhi DoE) | ✓ |
+| 2018-19 | Science | Sample QP | [CBSE/Class-9/School-Papers/2018-19/Science_Sample_QP.pdf](CBSE/Class-9/School-Papers/2018-19/Science_Sample_QP.pdf) | edudel.nic.in (Delhi DoE) | ✓ |
 | 2023 | Mathematics | Sample QP | [CBSE/Class-9/School-Papers/2023/Mathematics_Sample_QP.pdf](CBSE/Class-9/School-Papers/2023/Mathematics_Sample_QP.pdf) | KVS | ✓ |
+| 2023-24 | Mathematics | QP | [CBSE/Class-9/School-Papers/2023-24/Mathematics_QP.pdf](CBSE/Class-9/School-Papers/2023-24/Mathematics_QP.pdf) | edudel DoE (Delhi) | ✓ |
+| 2023-24 | Science | QP | [CBSE/Class-9/School-Papers/2023-24/Science_QP.pdf](CBSE/Class-9/School-Papers/2023-24/Science_QP.pdf) | KVS Lucknow Region | ✓ |
 
 ### ICSE Class 10 — Previous Year Board Exam Papers
 
