@@ -11,16 +11,23 @@ Free Indian school previous-year and sample question papers for Classes 6–10.
 
 | Board | Total Files |
 |-------|-------------|
-| CBSE  | 24 |
+| CBSE  | 42 |
 | ICSE  | 0 |
 | IB    | 0 |
-| **Total** | **24** |
+| **Total** | **42** |
 
 ## Folder Structure
 ```
 CBSE/
   Class-10/
-    2023/          (previous year board exam papers)
+    2015/          (previous year board exam papers)
+    2016/          (previous year board exam papers)
+    2017/          (previous year board exam papers)
+    2018/          (previous year board exam papers)
+    2019/          (previous year board exam papers)
+    2020/          (previous year board exam papers)
+    2022/          (previous year board exam papers — Term 2)
+    2023/          (previous year board exam papers + sample papers)
     2024/          (sample question papers + marking schemes)
     2025/          (sample question papers + marking schemes)
 ICSE/
@@ -31,7 +38,32 @@ IB/
 
 ## Paper Index
 
-### CBSE Class 10
+### CBSE Class 10 — Previous Year Board Exam Papers
+
+| Year | Subject | Type | File Path | Status |
+|------|---------|------|-----------|--------|
+| 2023 | Mathematics-Standard | QP | [CBSE/Class-10/2023/Mathematics-Standard_QP.pdf](CBSE/Class-10/2023/Mathematics-Standard_QP.pdf) | ✓ |
+| 2023 | Science | QP | [CBSE/Class-10/2023/Science_QP.pdf](CBSE/Class-10/2023/Science_QP.pdf) | ✓ |
+| 2023 | Social-Science | QP | [CBSE/Class-10/2023/Social-Science_QP.pdf](CBSE/Class-10/2023/Social-Science_QP.pdf) | ✓ |
+| 2023 | Hindi-A | QP | [CBSE/Class-10/2023/Hindi-A_QP.pdf](CBSE/Class-10/2023/Hindi-A_QP.pdf) | ✓ |
+| 2023 | English-Literature | QP | [CBSE/Class-10/2023/English-Literature_QP.pdf](CBSE/Class-10/2023/English-Literature_QP.pdf) | ✓ |
+| 2022 | Mathematics-Standard | QP | [CBSE/Class-10/2022/Mathematics-Standard_QP.pdf](CBSE/Class-10/2022/Mathematics-Standard_QP.pdf) | ✓ |
+| 2022 | Science | QP | [CBSE/Class-10/2022/Science_QP.pdf](CBSE/Class-10/2022/Science_QP.pdf) | ✓ |
+| 2020 | Mathematics-Standard | QP | [CBSE/Class-10/2020/Mathematics-Standard_QP.pdf](CBSE/Class-10/2020/Mathematics-Standard_QP.pdf) | ✓ |
+| 2020 | Science | QP | [CBSE/Class-10/2020/Science_QP.pdf](CBSE/Class-10/2020/Science_QP.pdf) | ✓ |
+| 2019 | Mathematics-Standard | QP | [CBSE/Class-10/2019/Mathematics-Standard_QP.pdf](CBSE/Class-10/2019/Mathematics-Standard_QP.pdf) | ✓ |
+| 2019 | Science | QP | [CBSE/Class-10/2019/Science_QP.pdf](CBSE/Class-10/2019/Science_QP.pdf) | ✓ |
+| 2018 | Mathematics-Standard | QP | [CBSE/Class-10/2018/Mathematics-Standard_QP.pdf](CBSE/Class-10/2018/Mathematics-Standard_QP.pdf) | ✓ |
+| 2018 | Science | QP | [CBSE/Class-10/2018/Science_QP.pdf](CBSE/Class-10/2018/Science_QP.pdf) | ✓ |
+| 2018 | Social-Science | QP | [CBSE/Class-10/2018/Social-Science_QP.pdf](CBSE/Class-10/2018/Social-Science_QP.pdf) | ✓ |
+| 2017 | Mathematics-Standard | QP | [CBSE/Class-10/2017/Mathematics-Standard_QP.pdf](CBSE/Class-10/2017/Mathematics-Standard_QP.pdf) | ✓ |
+| 2017 | Science | QP | [CBSE/Class-10/2017/Science_QP.pdf](CBSE/Class-10/2017/Science_QP.pdf) | ✓ |
+| 2016 | Mathematics-Standard | QP | [CBSE/Class-10/2016/Mathematics-Standard_QP.pdf](CBSE/Class-10/2016/Mathematics-Standard_QP.pdf) | ✓ |
+| 2016 | Science | QP | [CBSE/Class-10/2016/Science_QP.pdf](CBSE/Class-10/2016/Science_QP.pdf) | ✓ |
+| 2015 | Mathematics-Standard | QP | [CBSE/Class-10/2015/Mathematics-Standard_QP.pdf](CBSE/Class-10/2015/Mathematics-Standard_QP.pdf) | ✓ |
+| 2015 | Science | QP | [CBSE/Class-10/2015/Science_QP.pdf](CBSE/Class-10/2015/Science_QP.pdf) | ✓ |
+
+### CBSE Class 10 — Sample Question Papers + Marking Schemes
 
 | Year | Subject | Type | File Path | Status |
 |------|---------|------|-----------|--------|
@@ -55,10 +87,8 @@ IB/
 | 2024 | English-Language-Literature | MS | [CBSE/Class-10/2024/English-Language-Literature_MS.pdf](CBSE/Class-10/2024/English-Language-Literature_MS.pdf) | ✓ |
 | 2024 | Hindi-A | SQP | [CBSE/Class-10/2024/Hindi-A_SQP.pdf](CBSE/Class-10/2024/Hindi-A_SQP.pdf) | ✓ |
 | 2024 | Hindi-A | MS | [CBSE/Class-10/2024/Hindi-A_MS.pdf](CBSE/Class-10/2024/Hindi-A_MS.pdf) | ✓ |
-| 2023 | Mathematics-Standard | QP | [CBSE/Class-10/2023/Mathematics-Standard_QP.pdf](CBSE/Class-10/2023/Mathematics-Standard_QP.pdf) | ✓ |
-| 2023 | Science | QP | [CBSE/Class-10/2023/Science_QP.pdf](CBSE/Class-10/2023/Science_QP.pdf) | ✓ |
-| 2023 | Social-Science | QP | [CBSE/Class-10/2023/Social-Science_QP.pdf](CBSE/Class-10/2023/Social-Science_QP.pdf) | ✓ |
-| 2023 | Hindi-A | QP | [CBSE/Class-10/2023/Hindi-A_QP.pdf](CBSE/Class-10/2023/Hindi-A_QP.pdf) | ✓ |
+| 2023 | English-Literature | SQP | [CBSE/Class-10/2023/English-Literature_SQP.pdf](CBSE/Class-10/2023/English-Literature_SQP.pdf) | ✓ |
+| 2023 | English-Literature | MS | [CBSE/Class-10/2023/English-Literature_MS.pdf](CBSE/Class-10/2023/English-Literature_MS.pdf) | ✓ |
 
 ### ICSE
 
@@ -71,6 +101,7 @@ No free official IB MYP sample papers were available for download (see MISSING.m
 ## Notes
 - Only PDFs from official/free sources are included.
 - CBSE Class 10 is the only class where CBSE officially publishes sample papers and previous year question papers.
+- Previous year board exam papers (2015–2023) were sourced from aggregator sites (Byju's CDN, CollegeDekho, KollegeApply) since the official cbse.gov.in site only exposes papers via ZIP files with limited year coverage.
 - ICSE specimen papers are protected by download encryption; previous year ZIPs returned 404.
 - IB assessment materials require login and block automated access.
 - See [SOURCES.md](SOURCES.md) for original download URLs.
