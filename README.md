@@ -12,9 +12,10 @@ Free Indian school previous-year and sample question papers for Classes 6–10.
 | Board | Class | Total Files |
 |-------|-------|-------------|
 | CBSE  | 10    | 54 |
+| CBSE  | 9     | 3  |
 | ICSE  | 10    | 8  |
 | IB    | —     | 0  |
-| **Total** |   | **62** |
+| **Total** |   | **65** |
 
 ## Folder Structure
 ```
@@ -30,6 +31,10 @@ CBSE/
     2023/          (previous year board exam papers + sample papers)
     2024/          (sample question papers + marking schemes)
     2025/          (sample question papers + marking schemes)
+  Class-9/
+    School-Papers/ (school-level annual/half-yearly papers)
+      2023/        (sample papers)
+      2023-24/     (session-ending exam papers)
 ICSE/
   Class-10/
     2014/          (previous year board exam papers)
@@ -107,6 +112,14 @@ IB/
 | 2023 | English-Literature | SQP | [CBSE/Class-10/2023/English-Literature_SQP.pdf](CBSE/Class-10/2023/English-Literature_SQP.pdf) | ✓ |
 | 2023 | English-Literature | MS | [CBSE/Class-10/2023/English-Literature_MS.pdf](CBSE/Class-10/2023/English-Literature_MS.pdf) | ✓ |
 
+### CBSE Class 9 — School-Level Papers
+
+| Year | Subject | Type | File Path | Source | Status |
+|------|---------|------|-----------|--------|--------|
+| 2023-24 | Science | QP | [CBSE/Class-9/School-Papers/2023-24/Science_QP.pdf](CBSE/Class-9/School-Papers/2023-24/Science_QP.pdf) | KVS Lucknow Region | ✓ |
+| 2023-24 | Mathematics | QP | [CBSE/Class-9/School-Papers/2023-24/Mathematics_QP.pdf](CBSE/Class-9/School-Papers/2023-24/Mathematics_QP.pdf) | edudel DoE (Delhi) | ✓ |
+| 2023 | Mathematics | Sample QP | [CBSE/Class-9/School-Papers/2023/Mathematics_Sample_QP.pdf](CBSE/Class-9/School-Papers/2023/Mathematics_Sample_QP.pdf) | KVS | ✓ |
+
 ### ICSE Class 10 — Previous Year Board Exam Papers
 
 | Year | Subject | Type | File Path | Status |
@@ -128,6 +141,7 @@ No free official IB MYP sample papers were available for download (see MISSING.m
 - Only PDFs from official/free sources are included.
 - CBSE Class 10 is the only class where CBSE officially publishes sample papers and previous year question papers.
 - ICSE papers sourced from public aggregators (OSWAL360, Byju's, TopperLearning) since official CISCE links are protected.
+- School-level papers (Classes 6-9) sourced from KVS regional sites, edudel.nic.in (Delhi DoE), and public school WordPress sites.
 - Previous year board exam papers (2015–2023) were sourced from aggregator sites (Byju's CDN, CollegeDekho, KollegeApply, OSWAL) since the official cbse.gov.in site only exposes papers via ZIP files with limited year coverage.
 - IB assessment materials require login and block automated access.
 - See [SOURCES.md](SOURCES.md) for original download URLs.

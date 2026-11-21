@@ -67,6 +67,14 @@ Download date for all files: 2026-11-21
 | CBSE/Class-10/2015/Social-Science_QP.pdf | https://www.oswaal360.com/pluginfile.php/10939/mod_folder/content/0/pyp/cbse/class10/social_science/Solved%20Paper%202015.pdf | oswaal360.com | 2026-11-21 |
 | CBSE/Class-10/2015/English-Lang-Lit_QP.pdf | https://cdn1.byjus.com/wp-content/uploads/2021/01/CBSE-Class-10-English-Language-and-Literature-Previous-Year-Question-Paper-2015-Set-2-1-3.pdf | byjus.com | 2026-11-21 |
 
+## CBSE Class 9 — School-Level Papers
+
+| File Path | Original URL | Source Website | Download Date |
+|-----------|-------------|----------------|---------------|
+| CBSE/Class-9/School-Papers/2023-24/Science_QP.pdf | https://www.evidyarthi.in/wp-content/uploads/2024/07/cbse-class-9-science-previous-year-question-paper-term-II-2023-24.pdf | KVS Lucknow Region (via evidyarthi) | 2026-11-21 |
+| CBSE/Class-9/School-Papers/2023-24/Mathematics_QP.pdf | https://edustud.nic.in/edu/PracticePaper_2023_24/9/9_math_eng_pp_2023_24_1.pdf | edudel.nic.in (Delhi DoE) | 2026-11-21 |
+| CBSE/Class-9/School-Papers/2023/Mathematics_Sample_QP.pdf | https://kumarsir34.wordpress.com/wp-content/uploads/2023/02/maths-class-ix-sample-paper-test-01-for-annual-exam-2023-1.pdf | KVS (kumarsir34 WordPress) | 2026-11-21 |
+
 ## ICSE Class 10 — Previous Year Board Exam Papers (aggregators)
 
 | File Path | Original URL | Source Website | Download Date |
