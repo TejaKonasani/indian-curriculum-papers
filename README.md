@@ -1,74 +1,113 @@
 # Indian Curriculum Question Papers
 
-Free Indian school previous-year and sample question papers for Classes 6–10.
+Free Indian school previous-year, sample, and school-level question papers for **Classes 6–10** across CBSE, ICSE, and State boards.
 
 ## Boards Covered
 - **CBSE** (Central Board of Secondary Education)
 - **ICSE** (Council for the Indian School Certificate Examinations)
-- **IB** (International Baccalaureate — MYP free/legitimate material only)
+- **State Boards** (Kerala SCERT, Karnataka DERT)
 
-## Summary Counts
+## Summary Counts — Board × Class
 
-| Board | Class | Total Files |
-|-------|-------|-------------|
-| CBSE  | 10    | 61 |
-| CBSE  | 6     | 2  |
-| CBSE  | 7     | 2  |
-| CBSE  | 8     | 1  |
-| CBSE  | 9     | 6  |
-| ICSE  | 10    | 8  |
-| IB    | —     | 0  |
-| **Total** |   | **80** |
+| Board | Class 6 | Class 7 | Class 8 | Class 9 | Class 10 | Total |
+|-------|:-------:|:-------:|:-------:|:-------:|:--------:|:-----:|
+| CBSE  | 10 | 4 | 4 | 6 | 45 | 69 |
+| ICSE  | —  | —  | 2  | 6  | 11 | 19 |
+| State | 5  | 1  | —  | —  | —  | 6  |
+| **Total** | **15** | **5** | **6** | **12** | **56** | **94** |
+
+> Olympiad papers (6) are counted within their class rows above (CBSE classes 6–9).
 
 ## Folder Structure
 ```
 CBSE/
+  Class-06/
+    School-Papers/
+      2018-19/     (Maths, Sanskrit annual — SCERT Chhattisgarh)
+      2019-20/     (Maths Term I, CS Sample — Cambridge School Noida)
+      2024-25/     (Maths Model Paper — Loyola Academy)
+      2025-26/     (Science SQP, SST & Sanskrit Half Yearly — DAV, OPJAS)
+  Class-07/
+    School-Papers/
+      2018-19/     (English Monthly+Half Yearly+Annual — BEPCSSA)
+      2019-20/     (Maths Term I — Cambridge School Noida)
+  Class-08/
+    School-Papers/
+      2018-19/     (Mixed Subjects Annual — SCERT Chhattisgarh)
+      2019-20/     (Maths Term I — Cambridge School Noida)
+      2024-25/     (Science Mid-Term — Delhi DoE)
+  Class-09/
+    School-Papers/
+      2020-21/     (Social Science Sample — Kalinga University)
+      2024-25/     (Hindi Course A — CBSE official)
+      2025-26/     (Maths, SST, IT Half Yearly — OPJAS Raipur)
   Class-10/
-    2015/          (previous year board exam papers)
-    2016/          (previous year board exam papers)
-    2017/          (previous year board exam papers)
-    2018/          (previous year board exam papers)
-    2019/          (previous year board exam papers)
-    2020/          (previous year board exam papers)
-    2022-T2/       (Term 2 papers)
-    2023/          (previous year board exam papers + sample papers)
-    2024/          (sample question papers + marking schemes)
-    2025/          (sample question papers + marking schemes)
-    2026/          (sample question papers)
-  Class-6/
-    School-Papers/
-      2018-19/     (question banks)
-      2025-26/     (half-yearly papers)
-  Class-7/
-    School-Papers/
-      2017-18/     (sample papers)
-      2018-19/     (question banks)
-  Class-8/
-    School-Papers/
-      2018-19/     (question banks)
-  Class-9/
-    School-Papers/
-      2015-16/     (worksheets)
-      2018-19/     (sample papers)
-      2023/        (sample papers)
-      2023-24/     (session-ending exam papers)
+    2015–2026/     (previous-year board papers + sample papers + marking schemes)
+    School-Papers/2025-26/  (Hindi Course A SQP — CBSE official)
 ICSE/
+  Class-08/
+    School-Papers/
+      2019/        (History & Civics Sample — Byju's)
+      2024-25/     (Physics Question Bank — Stewart School)
+  Class-09/
+    School-Papers/
+      2018/        (Mathematics Sample — TopperLearning)
+      2019/        (English Sample — Byju's; Mixed Subjects — SimplyCoding)
+      2024-25/     (Chemistry Worksheet — GHS Allahabad; Geography Sample — Byju's)
+      2025/        (Mixed Subjects Term II — MHS Kanpur)
   Class-10/
-    2014/          (previous year board exam papers)
-    2015/          (previous year board exam papers)
-    2017/          (previous year board exam papers)
-    2018/          (previous year board exam papers)
-    2019/          (previous year board exam papers)
-    2020/          (previous year board exam papers)
-    2022/          (previous year board exam papers)
-    2023/          (previous year board exam papers)
-IB/
-  MYP/             (no free official papers available)
+    2014–2026/     (previous-year board exam papers)
+State-Boards/
+  Kerala/Class-06/School-Papers/2024-25/   (English, Hindi, Maths EM, Science EM, SST EM — First Term)
+  Karnataka/Class-07/School-Papers/2024-25/ (Maths Model Paper — Karnataka DERT)
+Olympiads/
+  SOF/Class-07, Class-08/        (Science Olympiad NSO)
+  ISTSE/Class-06, Class-07/      (Mixed Subjects Sample)
+  Arifinkidz/Class-06/           (Science Olympiad SSO)
+  ISWK/Class-09/                 (Computer Science Olympiad ICSO)
 ```
 
 ## Paper Index
 
-### CBSE Class 10 — Previous Year Board Exam Papers
+### CBSE Class 6 — School-Papers
+
+| Year | Subject | Type | School / Source | File Path | Status |
+|------|---------|------|-----------------|-----------|--------|
+| 2018-19 | Mathematics | Annual | SCERT Chhattisgarh | [CBSE/Class-06/School-Papers/2018-19/Mathematics_Annual_SCERT-Chhattisgarh.pdf](CBSE/Class-06/School-Papers/2018-19/Mathematics_Annual_SCERT-Chhattisgarh.pdf) | ✓ |
+| 2018-19 | Sanskrit | Annual | SCERT Chhattisgarh | [CBSE/Class-06/School-Papers/2018-19/Sanskrit_Annual_SCERT-Chhattisgarh.pdf](CBSE/Class-06/School-Papers/2018-19/Sanskrit_Annual_SCERT-Chhattisgarh.pdf) | ✓ |
+| 2019-20 | Mathematics | Term I | Cambridge School Noida | [CBSE/Class-06/School-Papers/2019-20/Mathematics_TermI_CambridgeSchool-Noida.pdf](CBSE/Class-06/School-Papers/2019-20/Mathematics_TermI_CambridgeSchool-Noida.pdf) | ✓ |
+| 2019-20 | Computer Science | Sample | Cambridge School Noida | [CBSE/Class-06/School-Papers/2019-20/ComputerScience_Sample_CambridgeSchool-Noida.pdf](CBSE/Class-06/School-Papers/2019-20/ComputerScience_Sample_CambridgeSchool-Noida.pdf) | ✓ |
+| 2024-25 | Mathematics | Model Paper | Loyola Academy of Excellence | [CBSE/Class-06/School-Papers/2024-25/Mathematics_ModelPaper_LoyolaAcademyOfExcellence.pdf](CBSE/Class-06/School-Papers/2024-25/Mathematics_ModelPaper_LoyolaAcademyOfExcellence.pdf) | ✓ |
+| 2025-26 | Science | SQP | DAV Centre for Academic Excellence | [CBSE/Class-06/School-Papers/2025-26/Science_SQP_DAV-CentreAcademicExcellence.pdf](CBSE/Class-06/School-Papers/2025-26/Science_SQP_DAV-CentreAcademicExcellence.pdf) | ✓ |
+| 2025-26 | Social Science | Half Yearly | OPJAS Raipur | [CBSE/Class-06/School-Papers/2025-26/Social-Science_HalfYearly_OPJAS-Raipur.pdf](CBSE/Class-06/School-Papers/2025-26/Social-Science_HalfYearly_OPJAS-Raipur.pdf) | ✓ |
+| 2025-26 | Sanskrit | Half Yearly | OPJAS Raipur | [CBSE/Class-06/School-Papers/2025-26/Sanskrit_HalfYearly_OPJAS-Raipur.pdf](CBSE/Class-06/School-Papers/2025-26/Sanskrit_HalfYearly_OPJAS-Raipur.pdf) | ✓ |
+
+### CBSE Class 7 — School-Papers
+
+| Year | Subject | Type | School / Source | File Path | Status |
+|------|---------|------|-----------------|-----------|--------|
+| 2018-19 | English | Monthly + Half Yearly + Annual | BEPCSSA (Bihar) | [CBSE/Class-07/School-Papers/2018-19/English_Monthly+HalfYearly+Annual_BEPCSSA.pdf](CBSE/Class-07/School-Papers/2018-19/English_Monthly+HalfYearly+Annual_BEPCSSA.pdf) | ✓ |
+| 2019-20 | Mathematics | Term I | Cambridge School Noida | [CBSE/Class-07/School-Papers/2019-20/Mathematics_TermI_CambridgeSchool-Noida.pdf](CBSE/Class-07/School-Papers/2019-20/Mathematics_TermI_CambridgeSchool-Noida.pdf) | ✓ |
+
+### CBSE Class 8 — School-Papers
+
+| Year | Subject | Type | School / Source | File Path | Status |
+|------|---------|------|-----------------|-----------|--------|
+| 2018-19 | Mixed Subjects | Annual | SCERT Chhattisgarh | [CBSE/Class-08/School-Papers/2018-19/Mixed-Subjects_Annual_SCERT-Chhattisgarh.pdf](CBSE/Class-08/School-Papers/2018-19/Mixed-Subjects_Annual_SCERT-Chhattisgarh.pdf) | ✓ |
+| 2019-20 | Mathematics | Term I | Cambridge School Noida | [CBSE/Class-08/School-Papers/2019-20/Mathematics_TermI_CambridgeSchool-Noida.pdf](CBSE/Class-08/School-Papers/2019-20/Mathematics_TermI_CambridgeSchool-Noida.pdf) | ✓ |
+| 2024-25 | Science | Mid-Term | Delhi DoE | [CBSE/Class-08/School-Papers/2024-25/Science-MidTerm-Delhi-DoE.pdf](CBSE/Class-08/School-Papers/2024-25/Science-MidTerm-Delhi-DoE.pdf) | ✓ |
+
+### CBSE Class 9 — School-Papers
+
+| Year | Subject | Type | School / Source | File Path | Status |
+|------|---------|------|-----------------|-----------|--------|
+| 2020-21 | Social Science | Sample | Kalinga University | [CBSE/Class-09/School-Papers/2020-21/Social-Science_Sample_KalingaUniversity.pdf](CBSE/Class-09/School-Papers/2020-21/Social-Science_Sample_KalingaUniversity.pdf) | ✓ |
+| 2024-25 | Hindi (Course A) | Paper | CBSE official | [CBSE/Class-09/School-Papers/2024-25/Hindi-CourseA-Paper-CBSE.pdf](CBSE/Class-09/School-Papers/2024-25/Hindi-CourseA-Paper-CBSE.pdf) | ✓ |
+| 2025-26 | Mathematics | Half Yearly | OPJAS Raipur | [CBSE/Class-09/School-Papers/2025-26/Mathematics_HalfYearly_OPJAS-Raipur.pdf](CBSE/Class-09/School-Papers/2025-26/Mathematics_HalfYearly_OPJAS-Raipur.pdf) | ✓ |
+| 2025-26 | Social Science | Half Yearly | OPJAS Raipur | [CBSE/Class-09/School-Papers/2025-26/Social-Science_HalfYearly_OPJAS-Raipur.pdf](CBSE/Class-09/School-Papers/2025-26/Social-Science_HalfYearly_OPJAS-Raipur.pdf) | ✓ |
+| 2025-26 | Information Technology | Half Yearly | OPJAS Raipur | [CBSE/Class-09/School-Papers/2025-26/Information-Technology_HalfYearly_OPJAS-Raipur.pdf](CBSE/Class-09/School-Papers/2025-26/Information-Technology_HalfYearly_OPJAS-Raipur.pdf) | ✓ |
+
+### CBSE Class 10 — Previous Year Board Papers
 
 | Year | Subject | Type | File Path | Status |
 |------|---------|------|-----------|--------|
@@ -79,8 +118,6 @@ IB/
 | 2023 | English-Literature | QP | [CBSE/Class-10/2023/English-Literature_QP.pdf](CBSE/Class-10/2023/English-Literature_QP.pdf) | ✓ |
 | 2022-T2 | Maths-Basic | QP | [CBSE/Class-10/2022-T2/Maths-Basic_QP.pdf](CBSE/Class-10/2022-T2/Maths-Basic_QP.pdf) | ✓ |
 | 2020 | Social-Science | QP | [CBSE/Class-10/2020/Social-Science_QP.pdf](CBSE/Class-10/2020/Social-Science_QP.pdf) | ✓ |
-| 2020 | Mathematics-Standard | QP | [CBSE/Class-10/2020/Mathematics-Standard_QP.pdf](CBSE/Class-10/2020/Mathematics-Standard_QP.pdf) | ✓ |
-| 2020 | Science | QP | [CBSE/Class-10/2020/Science_QP.pdf](CBSE/Class-10/2020/Science_QP.pdf) | ✓ |
 | 2019 | Social-Science | QP | [CBSE/Class-10/2019/Social-Science_QP.pdf](CBSE/Class-10/2019/Social-Science_QP.pdf) | ✓ |
 | 2019 | Science | QP | [CBSE/Class-10/2019/Science_QP.pdf](CBSE/Class-10/2019/Science_QP.pdf) | ✓ |
 | 2019 | Mathematics-Standard | QP | [CBSE/Class-10/2019/Mathematics-Standard_QP.pdf](CBSE/Class-10/2019/Mathematics-Standard_QP.pdf) | ✓ |
@@ -106,71 +143,48 @@ IB/
 
 | Year | Subject | Type | File Path | Status |
 |------|---------|------|-----------|--------|
-| 2025 | Mathematics-Standard | SQP | [CBSE/Class-10/2025/Mathematics-Standard_SQP.pdf](CBSE/Class-10/2025/Mathematics-Standard_SQP.pdf) | ✓ |
-| 2025 | Mathematics-Standard | MS | [CBSE/Class-10/2025/Mathematics-Standard_MS.pdf](CBSE/Class-10/2025/Mathematics-Standard_MS.pdf) | ✓ |
-| 2025 | Science | SQP | [CBSE/Class-10/2025/Science_SQP.pdf](CBSE/Class-10/2025/Science_SQP.pdf) | ✓ |
-| 2025 | Science | MS | [CBSE/Class-10/2025/Science_MS.pdf](CBSE/Class-10/2025/Science_MS.pdf) | ✓ |
-| 2025 | Social-Science | SQP | [CBSE/Class-10/2025/Social-Science_SQP.pdf](CBSE/Class-10/2025/Social-Science_SQP.pdf) | ✓ |
-| 2025 | Social-Science | MS | [CBSE/Class-10/2025/Social-Science_MS.pdf](CBSE/Class-10/2025/Social-Science_MS.pdf) | ✓ |
-| 2025 | English-Language-Literature | SQP | [CBSE/Class-10/2025/English-Language-Literature_SQP.pdf](CBSE/Class-10/2025/English-Language-Literature_SQP.pdf) | ✓ |
-| 2025 | English-Language-Literature | MS | [CBSE/Class-10/2025/English-Language-Literature_MS.pdf](CBSE/Class-10/2025/English-Language-Literature_MS.pdf) | ✓ |
-| 2025 | Hindi-A | SQP | [CBSE/Class-10/2025/Hindi-A_SQP.pdf](CBSE/Class-10/2025/Hindi-A_SQP.pdf) | ✓ |
-| 2025 | Hindi-A | MS | [CBSE/Class-10/2025/Hindi-A_MS.pdf](CBSE/Class-10/2025/Hindi-A_MS.pdf) | ✓ |
-| 2024 | Mathematics-Standard | SQP | [CBSE/Class-10/2024/Mathematics-Standard_SQP.pdf](CBSE/Class-10/2024/Mathematics-Standard_SQP.pdf) | ✓ |
-| 2024 | Mathematics-Standard | MS | [CBSE/Class-10/2024/Mathematics-Standard_MS.pdf](CBSE/Class-10/2024/Mathematics-Standard_MS.pdf) | ✓ |
-| 2024 | Science | SQP | [CBSE/Class-10/2024/Science_SQP.pdf](CBSE/Class-10/2024/Science_SQP.pdf) | ✓ |
-| 2024 | Science | MS | [CBSE/Class-10/2024/Science_MS.pdf](CBSE/Class-10/2024/Science_MS.pdf) | ✓ |
-| 2024 | Social-Science | SQP | [CBSE/Class-10/2024/Social-Science_SQP.pdf](CBSE/Class-10/2024/Social-Science_SQP.pdf) | ✓ |
-| 2024 | Social-Science | MS | [CBSE/Class-10/2024/Social-Science_MS.pdf](CBSE/Class-10/2024/Social-Science_MS.pdf) | ✓ |
-| 2024 | English-Language-Literature | SQP | [CBSE/Class-10/2024/English-Language-Literature_SQP.pdf](CBSE/Class-10/2024/English-Language-Literature_SQP.pdf) | ✓ |
-| 2024 | English-Language-Literature | MS | [CBSE/Class-10/2024/English-Language-Literature_MS.pdf](CBSE/Class-10/2024/English-Language-Literature_MS.pdf) | ✓ |
-| 2024 | Hindi-A | SQP | [CBSE/Class-10/2024/Hindi-A_SQP.pdf](CBSE/Class-10/2024/Hindi-A_SQP.pdf) | ✓ |
-| 2024 | Hindi-A | MS | [CBSE/Class-10/2024/Hindi-A_MS.pdf](CBSE/Class-10/2024/Hindi-A_MS.pdf) | ✓ |
-| 2023 | English-Literature | SQP | [CBSE/Class-10/2023/English-Literature_SQP.pdf](CBSE/Class-10/2023/English-Literature_SQP.pdf) | ✓ |
-| 2023 | English-Literature | MS | [CBSE/Class-10/2023/English-Literature_MS.pdf](CBSE/Class-10/2023/English-Literature_MS.pdf) | ✓ |
-| 2025 | Hindi-A | SQP | [CBSE/Class-10/2025/HindiCourseA_SQP.pdf](CBSE/Class-10/2025/HindiCourseA_SQP.pdf) | ✓ |
-| 2025 | Hindi-A | MS | [CBSE/Class-10/2025/HindiCourseA_MS.pdf](CBSE/Class-10/2025/HindiCourseA_MS.pdf) | ✓ |
-| 2025 | English-Language-Literature | SQP | [CBSE/Class-10/2025/EnglishL_SQP.pdf](CBSE/Class-10/2025/EnglishL_SQP.pdf) | ✓ |
-| 2025 | English-Language-Literature | MS | [CBSE/Class-10/2025/EnglishL_MS.pdf](CBSE/Class-10/2025/EnglishL_MS.pdf) | ✓ |
-| 2025 | Computer Application | SQP | [CBSE/Class-10/2025/ComputerApplication_SQP.pdf](CBSE/Class-10/2025/ComputerApplication_SQP.pdf) | ✓ |
-| 2025 | Computer Application | MS | [CBSE/Class-10/2025/ComputerApplication_MS.pdf](CBSE/Class-10/2025/ComputerApplication_MS.pdf) | ✓ |
-| 2026 | Computer Application | SQP | [CBSE/Class-10/2026/ComputerApplication_SQP.pdf](CBSE/Class-10/2026/ComputerApplication_SQP.pdf) | ✓ |
+| 2025 | Mathematics-Standard | SQP/MS | [CBSE/Class-10/2025/Mathematics-Standard_SQP.pdf](CBSE/Class-10/2025/Mathematics-Standard_SQP.pdf) | ✓ |
+| 2025 | Science | SQP/MS | [CBSE/Class-10/2025/Science_SQP.pdf](CBSE/Class-10/2025/Science_SQP.pdf) | ✓ |
+| 2025 | Social-Science | SQP/MS | [CBSE/Class-10/2025/Social-Science_SQP.pdf](CBSE/Class-10/2025/Social-Science_SQP.pdf) | ✓ |
+| 2025 | English-Language-Literature | SQP/MS | [CBSE/Class-10/2025/English-Language-Literature_SQP.pdf](CBSE/Class-10/2025/English-Language-Literature_SQP.pdf) | ✓ |
+| 2025 | Hindi-A | SQP/MS | [CBSE/Class-10/2025/Hindi-A_SQP.pdf](CBSE/Class-10/2025/Hindi-A_SQP.pdf) | ✓ |
+| 2025 | HindiCourseA | SQP/MS | [CBSE/Class-10/2025/HindiCourseA_SQP.pdf](CBSE/Class-10/2025/HindiCourseA_SQP.pdf) | ✓ |
+| 2025 | EnglishL | SQP/MS | [CBSE/Class-10/2025/EnglishL_SQP.pdf](CBSE/Class-10/2025/EnglishL_SQP.pdf) | ✓ |
+| 2025 | ComputerApplication | SQP/MS | [CBSE/Class-10/2025/ComputerApplication_SQP.pdf](CBSE/Class-10/2025/ComputerApplication_SQP.pdf) | ✓ |
+| 2024 | Mathematics-Standard | SQP/MS | [CBSE/Class-10/2024/Mathematics-Standard_SQP.pdf](CBSE/Class-10/2024/Mathematics-Standard_SQP.pdf) | ✓ |
+| 2024 | Science | SQP/MS | [CBSE/Class-10/2024/Science_SQP.pdf](CBSE/Class-10/2024/Science_SQP.pdf) | ✓ |
+| 2024 | Social-Science | SQP/MS | [CBSE/Class-10/2024/Social-Science_SQP.pdf](CBSE/Class-10/2024/Social-Science_SQP.pdf) | ✓ |
+| 2024 | English-Language-Literature | SQP/MS | [CBSE/Class-10/2024/English-Language-Literature_SQP.pdf](CBSE/Class-10/2024/English-Language-Literature_SQP.pdf) | ✓ |
+| 2024 | Hindi-A | SQP/MS | [CBSE/Class-10/2024/Hindi-A_SQP.pdf](CBSE/Class-10/2024/Hindi-A_SQP.pdf) | ✓ |
+| 2026 | ComputerApplication | SQP | [CBSE/Class-10/2026/ComputerApplication_SQP.pdf](CBSE/Class-10/2026/ComputerApplication_SQP.pdf) | ✓ |
+| 2025-26 | Hindi (Course A) | SQP | [CBSE/Class-10/School-Papers/2025-26/Hindi-CourseA-SQP-CBSE.pdf](CBSE/Class-10/School-Papers/2025-26/Hindi-CourseA-SQP-CBSE.pdf) | ✓ |
 
-### CBSE Class 6 — School-Level Papers
+### ICSE Class 8 — School-Papers
 
-| Year | Subject | Type | File Path | Source | Status |
-|------|---------|------|-----------|--------|--------|
-| 2018-19 | Mathematics | Question Bank | [CBSE/Class-6/School-Papers/2018-19/Mathematics_QuestionBank.pdf](CBSE/Class-6/School-Papers/2018-19/Mathematics_QuestionBank.pdf) | KVS (kumarsir34) | ✓ |
-| 2025-26 | Science | Half-Yearly QP | [CBSE/Class-6/School-Papers/2025-26/Science_HalfYearly_QP.pdf](CBSE/Class-6/School-Papers/2025-26/Science_HalfYearly_QP.pdf) | KVS (S3waas gov) | ✓ |
+| Year | Subject | Type | School / Source | File Path | Status |
+|------|---------|------|-----------------|-----------|--------|
+| 2019 | History & Civics | Sample | Byju's | [ICSE/Class-08/School-Papers/2019/History-Civics_Sample_Byjus.pdf](ICSE/Class-08/School-Papers/2019/History-Civics_Sample_Byjus.pdf) | ✓ |
+| 2024-25 | Physics | Question Bank | Stewart School CTC | [ICSE/Class-08/School-Papers/2024-25/Physics-QuestionBank-StewartSchool.pdf](ICSE/Class-08/School-Papers/2024-25/Physics-QuestionBank-StewartSchool.pdf) | ✓ |
 
-### CBSE Class 7 — School-Level Papers
+### ICSE Class 9 — School-Papers
 
-| Year | Subject | Type | File Path | Source | Status |
-|------|---------|------|-----------|--------|--------|
-| 2017-18 | Science | Sample QP | [CBSE/Class-7/School-Papers/2017-18/Science_Sample_QP.pdf](CBSE/Class-7/School-Papers/2017-18/Science_Sample_QP.pdf) | KVS Hyderabad (kumarsir34) | ✓ |
-| 2018-19 | Mathematics | Question Bank | [CBSE/Class-7/School-Papers/2018-19/Mathematics_QuestionBank.pdf](CBSE/Class-7/School-Papers/2018-19/Mathematics_QuestionBank.pdf) | KVS (kumarsir34) | ✓ |
+| Year | Subject | Type | School / Source | File Path | Status |
+|------|---------|------|-----------------|-----------|--------|
+| 2018 | Mathematics | Sample | TopperLearning | [ICSE/Class-09/School-Papers/2018/Mathematics_Sample_TopperLearning.pdf](ICSE/Class-09/School-Papers/2018/Mathematics_Sample_TopperLearning.pdf) | ✓ |
+| 2019 | English | Sample | Byju's | [ICSE/Class-09/School-Papers/2019/English_Sample_Byjus.pdf](ICSE/Class-09/School-Papers/2019/English_Sample_Byjus.pdf) | ✓ |
+| 2019 | Mixed Subjects | Sample | SimplyCoding | [ICSE/Class-09/School-Papers/2019/Mixed-Subjects_Sample_SimplyCoding.pdf](ICSE/Class-09/School-Papers/2019/Mixed-Subjects_Sample_SimplyCoding.pdf) | ✓ |
+| 2024-25 | Chemistry | Worksheet | GHS Allahabad | [ICSE/Class-09/School-Papers/2024-25/Chemistry-Worksheet-GHS-Allahabad.pdf](ICSE/Class-09/School-Papers/2024-25/Chemistry-Worksheet-GHS-Allahabad.pdf) | ✓ |
+| 2024-25 | Geography | Sample | Byju's | [ICSE/Class-09/School-Papers/2024-25/Geography-Sample-Byjus.pdf](ICSE/Class-09/School-Papers/2024-25/Geography-Sample-Byjus.pdf) | ✓ |
+| 2025 | Mixed Subjects | Term II | MHS Kanpur | [ICSE/Class-09/School-Papers/2025/Mixed-Subjects_TermII_MHS-Kanpur.pdf](ICSE/Class-09/School-Papers/2025/Mixed-Subjects_TermII_MHS-Kanpur.pdf) | ✓ |
 
-### CBSE Class 8 — School-Level Papers
-
-| Year | Subject | Type | File Path | Source | Status |
-|------|---------|------|-----------|--------|--------|
-| 2018-19 | Mathematics | Question Bank | [CBSE/Class-8/School-Papers/2018-19/Mathematics_QuestionBank.pdf](CBSE/Class-8/School-Papers/2018-19/Mathematics_QuestionBank.pdf) | KVS (kumarsir34) | ✓ |
-
-### CBSE Class 9 — School-Level Papers
-
-| Year | Subject | Type | File Path | Source | Status |
-|------|---------|------|-----------|--------|--------|
-| 2015-16 | Mathematics | Worksheet | [CBSE/Class-9/School-Papers/2015-16/Mathematics_Worksheet_QP.pdf](CBSE/Class-9/School-Papers/2015-16/Mathematics_Worksheet_QP.pdf) | edudel.nic.in (Delhi DoE) | ✓ |
-| 2018-19 | Science | Sample QP | [CBSE/Class-9/School-Papers/2018-19/Science_Sample_QP.pdf](CBSE/Class-9/School-Papers/2018-19/Science_Sample_QP.pdf) | edudel.nic.in (Delhi DoE) | ✓ |
-| 2023 | Mathematics | Sample QP | [CBSE/Class-9/School-Papers/2023/Mathematics_Sample_QP.pdf](CBSE/Class-9/School-Papers/2023/Mathematics_Sample_QP.pdf) | KVS | ✓ |
-| 2023-24 | Mathematics | QP | [CBSE/Class-9/School-Papers/2023-24/Mathematics_QP.pdf](CBSE/Class-9/School-Papers/2023-24/Mathematics_QP.pdf) | edudel DoE (Delhi) | ✓ |
-| 2023-24 | Science | QP | [CBSE/Class-9/School-Papers/2023-24/Science_QP.pdf](CBSE/Class-9/School-Papers/2023-24/Science_QP.pdf) | KVS Lucknow Region | ✓ |
-
-### ICSE Class 10 — Previous Year Board Exam Papers
+### ICSE Class 10 — Previous Year Board Papers
 
 | Year | Subject | Type | File Path | Status |
 |------|---------|------|-----------|--------|
+| 2026 | Physics | QP | [ICSE/Class-10/2026/Physics_QP.pdf](ICSE/Class-10/2026/Physics_QP.pdf) | ✓ |
+| 2026 | ComputerApplications | QP | [ICSE/Class-10/2026/ComputerApplications_QP.pdf](ICSE/Class-10/2026/ComputerApplications_QP.pdf) | ✓ |
 | 2023 | Chemistry | QP | [ICSE/Class-10/2023/Chemistry_QP.pdf](ICSE/Class-10/2023/Chemistry_QP.pdf) | ✓ |
+| 2023 | Literature | QP | [ICSE/Class-10/2023/Literature_QP.pdf](ICSE/Class-10/2023/Literature_QP.pdf) | ✓ |
 | 2022 | Biology | QP | [ICSE/Class-10/2022/Biology_QP.pdf](ICSE/Class-10/2022/Biology_QP.pdf) | ✓ |
 | 2020 | History & Civics | QP | [ICSE/Class-10/2020/History-Civics_QP.pdf](ICSE/Class-10/2020/History-Civics_QP.pdf) | ✓ |
 | 2019 | Physics | QP | [ICSE/Class-10/2019/Physics_QP.pdf](ICSE/Class-10/2019/Physics_QP.pdf) | ✓ |
@@ -179,16 +193,38 @@ IB/
 | 2015 | Geography | QP | [ICSE/Class-10/2015/Geography_QP.pdf](ICSE/Class-10/2015/Geography_QP.pdf) | ✓ |
 | 2014 | English Language | QP | [ICSE/Class-10/2014/English-Language_QP.pdf](ICSE/Class-10/2014/English-Language_QP.pdf) | ✓ |
 
-### IB MYP
+### State Board — Kerala (Class 6)
 
-No free official IB MYP sample papers were available for download (see MISSING.md).
+| Year | Subject | Type | Source | File Path | Status |
+|------|---------|------|--------|-----------|--------|
+| 2024-25 | English | First Term | Kerala SCERT | [State-Boards/Kerala/Class-06/School-Papers/2024-25/English-FirstTerm-Kerala-SCERT.pdf](State-Boards/Kerala/Class-06/School-Papers/2024-25/English-FirstTerm-Kerala-SCERT.pdf) | ✓ |
+| 2024-25 | Hindi | First Term | Kerala SCERT | [State-Boards/Kerala/Class-06/School-Papers/2024-25/Hindi-FirstTerm-Kerala-SCERT.pdf](State-Boards/Kerala/Class-06/School-Papers/2024-25/Hindi-FirstTerm-Kerala-SCERT.pdf) | ✓ |
+| 2024-25 | Mathematics (EM) | First Term | Kerala SCERT | [State-Boards/Kerala/Class-06/School-Papers/2024-25/Maths-EM-FirstTerm-Kerala-SCERT.pdf](State-Boards/Kerala/Class-06/School-Papers/2024-25/Maths-EM-FirstTerm-Kerala-SCERT.pdf) | ✓ |
+| 2024-25 | Science (EM) | First Term | Kerala SCERT | [State-Boards/Kerala/Class-06/School-Papers/2024-25/Science-EM-FirstTerm-Kerala-SCERT.pdf](State-Boards/Kerala/Class-06/School-Papers/2024-25/Science-EM-FirstTerm-Kerala-SCERT.pdf) | ✓ |
+| 2024-25 | Social Science (EM) | First Term | Kerala SCERT | [State-Boards/Kerala/Class-06/School-Papers/2024-25/Social-Science-EM-FirstTerm-Kerala-SCERT.pdf](State-Boards/Kerala/Class-06/School-Papers/2024-25/Social-Science-EM-FirstTerm-Kerala-SCERT.pdf) | ✓ |
+
+### State Board — Karnataka (Class 7)
+
+| Year | Subject | Type | Source | File Path | Status |
+|------|---------|------|--------|-----------|--------|
+| 2024-25 | Mathematics | Model Paper | Karnataka DERT | [State-Boards/Karnataka/Class-07/School-Papers/2024-25/Maths-ModelPaper-Karnataka-DERT.pdf](State-Boards/Karnataka/Class-07/School-Papers/2024-25/Maths-ModelPaper-Karnataka-DERT.pdf) | ✓ |
+
+### Olympiads
+
+| Class | Subject | Type | Organisation | File Path | Status |
+|-------|---------|------|--------------|-----------|--------|
+| 6 | Mixed Subjects | Sample | ISTSE | [Olympiads/ISTSE/Class-06/Mixed-Subjects_ISTSE-Sample.pdf](Olympiads/ISTSE/Class-06/Mixed-Subjects_ISTSE-Sample.pdf) | ✓ |
+| 6 | Science | Olympiad (SSO) | Arifinkidz | [Olympiads/Arifinkidz/Class-06/Science_Olympiad_Arifinkidz.pdf](Olympiads/Arifinkidz/Class-06/Science_Olympiad_Arifinkidz.pdf) | ✓ |
+| 7 | Mixed Subjects | Sample | ISTSE | [Olympiads/ISTSE/Class-07/Mixed-Subjects_ISTSE-Sample.pdf](Olympiads/ISTSE/Class-07/Mixed-Subjects_ISTSE-Sample.pdf) | ✓ |
+| 7 | Science | Olympiad (NSO) | SOF | [Olympiads/SOF/Class-07/Science_Olympiad_SOF-NSO.pdf](Olympiads/SOF/Class-07/Science_Olympiad_SOF-NSO.pdf) | ✓ |
+| 8 | Science | Olympiad (NSO) | SOF | [Olympiads/SOF/Class-08/Science_Olympiad_SOF-NSO.pdf](Olympiads/SOF/Class-08/Science_Olympiad_SOF-NSO.pdf) | ✓ |
+| 9 | Computer Science | Olympiad (ICSO) | ISWK Oman | [Olympiads/ISWK/Class-09/Computer-Science_Olympiad_ISWK-Oman.pdf](Olympiads/ISWK/Class-09/Computer-Science_Olympiad_ISWK-Oman.pdf) | ✓ |
 
 ## Notes
-- Only PDFs from official/free sources are included.
-- CBSE Class 10 is the only class where CBSE officially publishes sample papers and previous year question papers.
-- ICSE papers sourced from public aggregators (OSWAL360, Byju's, TopperLearning) since official CISCE links are protected.
-- School-level papers (Classes 6-9) sourced from KVS regional sites, edudel.nic.in (Delhi DoE), and public school WordPress sites.
-- Previous year board exam papers (2015–2023) were sourced from aggregator sites (Byju's CDN, CollegeDekho, KollegeApply, OSWAL) since the official cbse.gov.in site only exposes papers via ZIP files with limited year coverage.
-- IB assessment materials require login and block automated access.
+- Only PDFs from official/free sources are included. No logins, paywalls, or portals bypassed.
+- All files verified: valid PDF header, >10 KB, class/subject/year confirmed from content.
+- Olympiad papers are stored separately under `Olympiads/<Org>/Class-NN/` (not School-Papers).
 - See [SOURCES.md](SOURCES.md) for original download URLs.
+- See [SCHOOLS.md](SCHOOLS.md) for every school/site visited.
 - See [MISSING.md](MISSING.md) for papers that could not be found.
+- See [NEEDS_SCRAPER.md](NEEDS_SCRAPER.md) for pages requiring JS rendering to extract PDFs.
