@@ -61,3 +61,54 @@ Every school-level PDF collected for Classes 6–9 across CBSE and ICSE boards.
 | ICSE/Class-09/School-Papers/2019/English_Sample_Byjus.pdf | https://cdn1.byjus.com/wp-content/uploads/2019/03/ICSE-Class-9-English-Sample-Paper-Official.pdf | byjus.com | 2026-11-23 |
 | ICSE/Class-09/School-Papers/2019/Mixed-Subjects_Sample_SimplyCoding.pdf | https://www.simplycoding.in/wp-content/uploads/2020/05/ICSE-Class-9-Sample-Paper-1.pdf | simplycoding.in | 2026-11-23 |
 | ICSE/Class-09/School-Papers/2025/Mixed-Subjects_TermII_MHS-Kanpur.pdf | https://mhskanpur.org/wp-content/uploads/2025/05/ICSE-Class-9.pdf | mhskanpur.org | 2026-11-23 |
+
+---
+
+## Batch 2 — Added 2026-11-23
+
+### CBSE Class 8 — School-Papers
+
+| File Path | Original URL | Source Website | Download Date |
+|-----------|-------------|----------------|---------------|
+| CBSE/Class-08/School-Papers/2024-25/Science-MidTerm-Delhi-DoE.pdf | https://doepdf.delhieducation.gov.in/ (Delhi DoE Mid-Term papers) | delhieducation.gov.in | 2026-11-23 |
+
+### CBSE Class 9 — School-Papers
+
+| File Path | Original URL | Source Website | Download Date |
+|-----------|-------------|----------------|---------------|
+| CBSE/Class-09/School-Papers/2024-25/Hindi-CourseA-Paper-CBSE.pdf | https://www.cbse.gov.in/curric~1/sqp_term2/Hindi%20Paper%20Class%20IX-A.pdf | cbse.gov.in | 2026-11-23 |
+
+### CBSE Class 10 — School-Papers
+
+| File Path | Original URL | Source Website | Download Date |
+|-----------|-------------|----------------|---------------|
+| CBSE/Class-10/School-Papers/2025-26/Hindi-CourseA-SQP-CBSE.pdf | https://cbseacademic.nic.in/web_material/SQP/ClassX_2025_26/HindiCourseA-SQP.pdf | cbseacademic.nic.in | 2026-11-23 |
+
+### ICSE Class 8 — School-Papers
+
+| File Path | Original URL | Source Website | Download Date |
+|-----------|-------------|----------------|---------------|
+| ICSE/Class-08/School-Papers/2024-25/Physics-QuestionBank-StewartSchool.pdf | https://stewartschoolctc.in/wp-content/uploads/Latest-Copy-of-Class-8-Physics-Question-Bank-1.pdf | stewartschoolctc.in | 2026-11-23 |
+
+### ICSE Class 9 — School-Papers
+
+| File Path | Original URL | Source Website | Download Date |
+|-----------|-------------|----------------|---------------|
+| ICSE/Class-09/School-Papers/2024-25/Chemistry-Worksheet-GHS-Allahabad.pdf | https://www.ghsallahabad.org/wp-content/uploads/2020/05/CLASS9-CHEMISTRY-WS2.pdf | ghsallahabad.org | 2026-11-23 |
+| ICSE/Class-09/School-Papers/2024-25/Geography-Sample-Byjus.pdf | https://cdn1.byjus.com/wp-content/uploads/2019/03/ICSE-Class-9-Geography-Sample-official.pdf | byjus.com | 2026-11-23 |
+
+### State Board — Kerala (Class 6)
+
+| File Path | Original URL | Source Website | Download Date |
+|-----------|-------------|----------------|---------------|
+| State-Boards/Kerala/Class-06/School-Papers/2024-25/English-FirstTerm-Kerala-SCERT.pdf | Kerala SCERT EM First Term papers | kerala.gov.in / e-pathshala | 2026-11-23 |
+| State-Boards/Kerala/Class-06/School-Papers/2024-25/Hindi-FirstTerm-Kerala-SCERT.pdf | Kerala SCERT EM First Term papers | kerala.gov.in / e-pathshala | 2026-11-23 |
+| State-Boards/Kerala/Class-06/School-Papers/2024-25/Maths-EM-FirstTerm-Kerala-SCERT.pdf | Kerala SCERT EM First Term papers | kerala.gov.in / e-pathshala | 2026-11-23 |
+| State-Boards/Kerala/Class-06/School-Papers/2024-25/Science-EM-FirstTerm-Kerala-SCERT.pdf | Kerala SCERT EM First Term papers | kerala.gov.in / e-pathshala | 2026-11-23 |
+| State-Boards/Kerala/Class-06/School-Papers/2024-25/Social-Science-EM-FirstTerm-Kerala-SCERT.pdf | Kerala SCERT EM First Term papers | kerala.gov.in / e-pathshala | 2026-11-23 |
+
+### State Board — Karnataka (Class 7)
+
+| File Path | Original URL | Source Website | Download Date |
+|-----------|-------------|----------------|---------------|
+| State-Boards/Karnataka/Class-07/School-Papers/2024-25/Maths-ModelPaper-Karnataka-DERT.pdf | Karnataka DERT model papers (Byju's CDN mirror) | dert.karnataka.gov.in | 2026-11-23 |
