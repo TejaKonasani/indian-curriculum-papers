@@ -1,11 +1,11 @@
 # Indian Curriculum Question Papers
 
-Free Indian school previous-year, sample, and school-level question papers for **Classes 6–10** across CBSE, ICSE, and State boards.
+Free Indian school previous-year, sample, and school-level question papers for **Classes 6–10** across CBSE, ICSE, and IB MYP.
 
 ## Boards Covered
 - **CBSE** (Central Board of Secondary Education)
 - **ICSE** (Council for the Indian School Certificate Examinations)
-- **State Boards** (Kerala SCERT, Karnataka DERT)
+- **IB MYP** (International Baccalaureate Middle Years Programme)
 
 ## Summary Counts — Board × Class
 
@@ -13,9 +13,8 @@ Free Indian school previous-year, sample, and school-level question papers for *
 |-------|:-------:|:-------:|:-------:|:-------:|:--------:|:-----:|
 | CBSE  | 10 | 4 | 4 | 10 | 44 | 72 |
 | ICSE  | —  | —  | 2  | 6  | 11 | 19 |
-| State | 5  | 1  | —  | —  | —  | 6  |
 | Olympiads | 2 | 2 | 1 | 1 | — | 6 |
-| **Total** | **17** | **7** | **7** | **17** | **55** | **103** |
+| **Total** | **12** | **6** | **7** | **17** | **55** | **97** |
 
 > Olympiad papers are counted separately in their own row. CBSE counts combine `Class-0N` school papers with the single-digit `Class-N` KVS/edudel folders.
 
@@ -36,9 +35,6 @@ ICSE/
   Class-08/School-Papers/        (Byju's, Stewart School)
   Class-09/School-Papers/        (TopperLearning, Byju's, SimplyCoding, GHS Allahabad, MHS Kanpur)
   Class-10/                      (previous-year board papers 2014–2026)
-State-Boards/
-  Kerala/Class-06/School-Papers/2024-25/   (First Term papers — Kerala SCERT)
-  Karnataka/Class-07/School-Papers/2024-25/ (Maths Model Paper — Karnataka DERT)
 Olympiads/
   Arifinkidz/Class-06/           (Science Olympiad SSO)
   ISTSE/Class-06, Class-07/      (Mixed Subjects Sample)
@@ -187,22 +183,6 @@ Olympiads/
 | 2015 | Geography | QP | [ICSE/Class-10/2015/Geography_QP.pdf](ICSE/Class-10/2015/Geography_QP.pdf) | ✓ |
 | 2014 | English Language | QP | [ICSE/Class-10/2014/English-Language_QP.pdf](ICSE/Class-10/2014/English-Language_QP.pdf) | ✓ |
 
-### State Board — Kerala (Class 6)
-
-| Year | Subject | Type | Source | File Path | Status |
-|------|---------|------|--------|-----------|--------|
-| 2024-25 | English | First Term | Kerala SCERT | [State-Boards/Kerala/Class-06/School-Papers/2024-25/English-FirstTerm-Kerala-SCERT.pdf](State-Boards/Kerala/Class-06/School-Papers/2024-25/English-FirstTerm-Kerala-SCERT.pdf) | ✓ |
-| 2024-25 | Hindi | First Term | Kerala SCERT | [State-Boards/Kerala/Class-06/School-Papers/2024-25/Hindi-FirstTerm-Kerala-SCERT.pdf](State-Boards/Kerala/Class-06/School-Papers/2024-25/Hindi-FirstTerm-Kerala-SCERT.pdf) | ✓ |
-| 2024-25 | Mathematics (EM) | First Term | Kerala SCERT | [State-Boards/Kerala/Class-06/School-Papers/2024-25/Maths-EM-FirstTerm-Kerala-SCERT.pdf](State-Boards/Kerala/Class-06/School-Papers/2024-25/Maths-EM-FirstTerm-Kerala-SCERT.pdf) | ✓ |
-| 2024-25 | Science (EM) | First Term | Kerala SCERT | [State-Boards/Kerala/Class-06/School-Papers/2024-25/Science-EM-FirstTerm-Kerala-SCERT.pdf](State-Boards/Kerala/Class-06/School-Papers/2024-25/Science-EM-FirstTerm-Kerala-SCERT.pdf) | ✓ |
-| 2024-25 | Social Science (EM) | First Term | Kerala SCERT | [State-Boards/Kerala/Class-06/School-Papers/2024-25/Social-Science-EM-FirstTerm-Kerala-SCERT.pdf](State-Boards/Kerala/Class-06/School-Papers/2024-25/Social-Science-EM-FirstTerm-Kerala-SCERT.pdf) | ✓ |
-
-### State Board — Karnataka (Class 7)
-
-| Year | Subject | Type | Source | File Path | Status |
-|------|---------|------|--------|-----------|--------|
-| 2024-25 | Mathematics | Model Paper | Karnataka DERT | [State-Boards/Karnataka/Class-07/School-Papers/2024-25/Maths-ModelPaper-Karnataka-DERT.pdf](State-Boards/Karnataka/Class-07/School-Papers/2024-25/Maths-ModelPaper-Karnataka-DERT.pdf) | ✓ |
-
 ### Olympiads
 
 | Class | Subject | Type | Organisation | File Path | Status |
@@ -220,6 +200,5 @@ Olympiads/
 - Olympiad papers are stored separately under `Olympiads/<Org>/Class-NN/` (not School-Papers).
 - Single-digit class folders (`Class-6`, `Class-7`, etc.) contain KVS/edudel question banks and are retained alongside `Class-06` etc.
 - See [SOURCES.md](SOURCES.md) for original download URLs.
-- See [SCHOOLS.md](SCHOOLS.md) for every school/site visited.
 - See [MISSING.md](MISSING.md) for papers that could not be found.
 - See [NEEDS_SCRAPER.md](NEEDS_SCRAPER.md) for pages requiring JS rendering to extract PDFs.

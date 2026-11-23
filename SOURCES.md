@@ -14,7 +14,6 @@ Every school-level PDF collected for Classes 6–9 across CBSE and ICSE boards.
 | CBSE/Class-06/School-Papers/2019-20/ComputerScience_Sample_CambridgeSchool-Noida.pdf | https://noida.cambridgeschool.edu.in/wp-content/uploads/sites/4/2019/09/class-vi-sample-paper.pdf | noida.cambridgeschool.edu.in | 2026-11-23 |
 | CBSE/Class-06/School-Papers/2019-20/Mathematics_TermI_CambridgeSchool-Noida.pdf | https://noida.cambridgeschool.edu.in/wp-content/uploads/sites/4/2019/09/class-6-Maths-Term-I-sample-paper.pdf | noida.cambridgeschool.edu.in | 2026-11-23 |
 | CBSE/Class-06/School-Papers/2024-25/Mathematics_ModelPaper_LoyolaAcademyOfExcellence.pdf | https://loyolaexcellence.org/mq/6th.pdf | loyolaexcellence.org | 2026-11-23 |
-| CBSE/Class-06/School-Papers/2024-25/Mixed-Subjects_ISTSE-Sample.pdf | https://istse.org/downloads/sample-question-paper/ISTSE-Sample-Question-Paper-for-Class-6.pdf | istse.org | 2026-11-23 |
 | CBSE/Class-06/School-Papers/2024/Science_Olympiad_Arifinkidz.pdf | https://arifinkidz.com/wp-content/uploads/2025/06/Arifinkidz-Summer-Science-Olympiad-SSO-2024_Question-Paper-Grade-6.pdf | arifinkidz.com | 2026-11-23 |
 | CBSE/Class-06/School-Papers/2025-26/Sanskrit_HalfYearly_OPJAS-Raipur.pdf | https://www.opjsrgh.in/Content/QP/FIRST_TERM/6-sanskrit.pdf | opjsrgh.in | 2026-11-23 |
 | CBSE/Class-06/School-Papers/2025-26/Science_SQP_DAV-CentreAcademicExcellence.pdf | https://davcpscn.com/File/67/CEC_Class%20VI_Science%20SQP.pdf | davcpscn.com | 2026-11-23 |
@@ -26,7 +25,6 @@ Every school-level PDF collected for Classes 6–9 across CBSE and ICSE boards.
 |-----------|-------------|----------------|---------------|
 | CBSE/Class-07/School-Papers/2018-19/English_Monthly+HalfYearly+Annual_BEPCSSA.pdf | https://www.bepcssa.in/en/mulyankan-hastak/Class%20-%207/English.pdf | bepcssa.in | 2026-11-23 |
 | CBSE/Class-07/School-Papers/2019-20/Mathematics_TermI_CambridgeSchool-Noida.pdf | https://noida.cambridgeschool.edu.in/wp-content/uploads/sites/4/2019/09/Class-7-Maths-Term-I-Sample-Paper.pdf | noida.cambridgeschool.edu.in | 2026-11-23 |
-| CBSE/Class-07/School-Papers/2024-25/Mixed-Subjects_ISTSE-Sample.pdf | https://istse.org/downloads/sample-question-paper/ISTSE-Sample-Question-Paper-for-Class-7.pdf | istse.org | 2026-11-23 |
 | CBSE/Class-07/School-Papers/2024-25/Science_Olympiad_SOF-NSO.pdf | https://sofworld.org/sites/default/files/Class-7_7.pdf | sofworld.org | 2026-11-23 |
 
 ## CBSE Class 8 — School-Papers
@@ -96,19 +94,3 @@ Every school-level PDF collected for Classes 6–9 across CBSE and ICSE boards.
 |-----------|-------------|----------------|---------------|
 | ICSE/Class-09/School-Papers/2024-25/Chemistry-Worksheet-GHS-Allahabad.pdf | https://www.ghsallahabad.org/wp-content/uploads/2020/05/CLASS9-CHEMISTRY-WS2.pdf | ghsallahabad.org | 2026-11-23 |
 | ICSE/Class-09/School-Papers/2024-25/Geography-Sample-Byjus.pdf | https://cdn1.byjus.com/wp-content/uploads/2019/03/ICSE-Class-9-Geography-Sample-official.pdf | byjus.com | 2026-11-23 |
-
-### State Board — Kerala (Class 6)
-
-| File Path | Original URL | Source Website | Download Date |
-|-----------|-------------|----------------|---------------|
-| State-Boards/Kerala/Class-06/School-Papers/2024-25/English-FirstTerm-Kerala-SCERT.pdf | Kerala SCERT EM First Term papers | kerala.gov.in / e-pathshala | 2026-11-23 |
-| State-Boards/Kerala/Class-06/School-Papers/2024-25/Hindi-FirstTerm-Kerala-SCERT.pdf | Kerala SCERT EM First Term papers | kerala.gov.in / e-pathshala | 2026-11-23 |
-| State-Boards/Kerala/Class-06/School-Papers/2024-25/Maths-EM-FirstTerm-Kerala-SCERT.pdf | Kerala SCERT EM First Term papers | kerala.gov.in / e-pathshala | 2026-11-23 |
-| State-Boards/Kerala/Class-06/School-Papers/2024-25/Science-EM-FirstTerm-Kerala-SCERT.pdf | Kerala SCERT EM First Term papers | kerala.gov.in / e-pathshala | 2026-11-23 |
-| State-Boards/Kerala/Class-06/School-Papers/2024-25/Social-Science-EM-FirstTerm-Kerala-SCERT.pdf | Kerala SCERT EM First Term papers | kerala.gov.in / e-pathshala | 2026-11-23 |
-
-### State Board — Karnataka (Class 7)
-
-| File Path | Original URL | Source Website | Download Date |
-|-----------|-------------|----------------|---------------|
-| State-Boards/Karnataka/Class-07/School-Papers/2024-25/Maths-ModelPaper-Karnataka-DERT.pdf | Karnataka DERT model papers (Byju's CDN mirror) | dert.karnataka.gov.in | 2026-11-23 |

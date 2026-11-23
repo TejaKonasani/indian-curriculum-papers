@@ -18,13 +18,6 @@ This file tracks pages where direct PDF download links could NOT be extracted us
 - **Issue:** WebFetch returned network error. Karnataka state board SA2 papers likely exist but page is dynamically rendered.
 - **Needed:** Retry with headless browser; extract Class 6-9 SA1/SA2 papers.
 
-### Kerala SCERT — examwinner.com / educationobserver.com
-- **URLs:**
-  - `https://www.examwinner.com/kerala-sslce-model-question-papers/`
-  - `https://www.educationobserver.com/forum/` (Kerala SSLC forum)
-- **Issue:** Pages have navigation structure but no direct PDF URLs in fetched HTML. Forum attachment pages require parsing of download links behind JS/redirects.
-- **Needed:** Parse forum attachment URLs; follow redirect to actual PDF host.
-
 ---
 
 ## KVS Regional Sites
@@ -68,17 +61,26 @@ This file tracks pages where direct PDF download links could NOT be extracted us
 
 ---
 
+## IB MYP Assessment Materials
+
+### IB Official Website
+- **URL:** `https://www.ibo.org/programmes/middle-years-programme/assessment-and-evaluation/`
+- **Issue:** All MYP assessment materials, specimen papers, and past papers require an IB login (school coordinator access). Public pages return 403.
+- **Needed:** Only third-party free resources (Embibe MYP, Tes.com free uploads, teacher blogs) are accessible. Official IB papers remain behind login.
+
+---
+
 ## Summary of Gaps
 
 | Category | Status | Next Step |
 |----------|--------|-----------|
-| Telangana SCERT papers | JS-rendered / timeout | Headless browser retry |
-| Karnataka DERT SA2 papers | Network error | Headless browser retry |
-| Kerala forum attachments | JS/redirect | Parse attachment URLs |
+| Telangana SCERT papers | JS-rendered / timeout | Headless browser retry (state board — deprioritized) |
+| Karnataka DERT SA2 papers | Network error | Headless browser retry (state board — deprioritized) |
 | KVS Class 6-9 papers | Not on regional sites | Individual school sites |
 | ICSE science (Scribd/Vedantu) | Login/JS modal | Headless browser + session |
 | CBSE Hindi Class 6-8 | Not on cbseacademic | School-level scraping |
+| IB MYP official papers | Login required | Third-party free resources only |
 
 ---
 
-*Last updated: 2026-11-23 (Batch 2)*
+*Last updated: 2026-11-23 (PART 0 cleanup — State-Boards removed)*
