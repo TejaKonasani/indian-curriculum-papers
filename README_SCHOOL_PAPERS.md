@@ -7,17 +7,18 @@ Collected on 2026-11-23 from public school websites and legitimate free sources.
 
 | Board | Class | Total Files |
 |-------|-------|-------------|
-| CBSE  | 6     | 8 |
-| CBSE  | 7     | 2 |
+| CBSE  | 6     | 10 |
+| CBSE  | 7     | 4 |
 | CBSE  | 8     | 4 |
-| CBSE  | 9     | 5 |
-| CBSE  | 10    | 1 |
+| CBSE  | 9     | 6 |
+| CBSE  | 10    | 44 |
+| CBSE  | 6 (alt folder) | 2 |
 | ICSE  | 8     | 2 |
 | ICSE  | 9     | 5 |
 | Kerala State | 6 | 5 |
 | Karnataka State | 7 | 1 |
 | Olympiads (all classes) | — | 6 |
-| **Total PDFs** |   | **39** |
+| **Total PDFs** |   | **80** |
 
 ## Folder Structure
 ```
