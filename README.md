@@ -11,60 +11,39 @@ Free Indian school previous-year, sample, and school-level question papers for *
 
 | Board | Class 6 | Class 7 | Class 8 | Class 9 | Class 10 | Total |
 |-------|:-------:|:-------:|:-------:|:-------:|:--------:|:-----:|
-| CBSE  | 10 | 4 | 4 | 6 | 45 | 69 |
-| ICSE  | —  | —  | 2  | 6  | 11 | 19 |
-| State | 5  | 1  | —  | —  | —  | 6  |
-| **Total** | **15** | **5** | **6** | **12** | **56** | **94** |
+| CBSE  | 9 | 3 | 3 | 5 | 46 | 66 |
+| ICSE  | — | — | 2 | 6 | 11 | 19 |
+| State | 5 | 1 | — | — | — | 6 |
+| Olympiads | 2 | 2 | 1 | 1 | — | 6 |
+| **Total** | **16** | **6** | **6** | **12** | **57** | **97** |
 
-> Olympiad papers (6) are counted within their class rows above (CBSE classes 6–9).
+> Olympiad papers are counted separately in their own row. CBSE counts include school papers only; Olympiads are listed under `Olympiads/`.
 
 ## Folder Structure
 ```
 CBSE/
-  Class-06/
-    School-Papers/
-      2018-19/     (Maths, Sanskrit annual — SCERT Chhattisgarh)
-      2019-20/     (Maths Term I, CS Sample — Cambridge School Noida)
-      2024-25/     (Maths Model Paper — Loyola Academy)
-      2025-26/     (Science SQP, SST & Sanskrit Half Yearly — DAV, OPJAS)
-  Class-07/
-    School-Papers/
-      2018-19/     (English Monthly+Half Yearly+Annual — BEPCSSA)
-      2019-20/     (Maths Term I — Cambridge School Noida)
-  Class-08/
-    School-Papers/
-      2018-19/     (Mixed Subjects Annual — SCERT Chhattisgarh)
-      2019-20/     (Maths Term I — Cambridge School Noida)
-      2024-25/     (Science Mid-Term — Delhi DoE)
-  Class-09/
-    School-Papers/
-      2020-21/     (Social Science Sample — Kalinga University)
-      2024-25/     (Hindi Course A — CBSE official)
-      2025-26/     (Maths, SST, IT Half Yearly — OPJAS Raipur)
-  Class-10/
-    2015–2026/     (previous-year board papers + sample papers + marking schemes)
-    School-Papers/2025-26/  (Hindi Course A SQP — CBSE official)
+  Class-06/School-Papers/        (SCERT Chhattisgarh, Cambridge Noida, OPJAS, DAV)
+  Class-07/School-Papers/        (BEPCSSA, Cambridge Noida)
+  Class-08/School-Papers/        (SCERT Chhattisgarh, Cambridge Noida, Delhi DoE)
+  Class-09/School-Papers/        (Kalinga University, OPJAS, CBSE official)
+  Class-10/                      (previous-year board papers 2015–2026 + SQP/MS)
+    School-Papers/2025-26/       (Hindi Course A SQP)
+  Class-6/School-Papers/         (KVS question banks — single-digit folder retained)
+  Class-7/School-Papers/         (KVS question banks — single-digit folder retained)
+  Class-8/School-Papers/         (KVS question banks — single-digit folder retained)
+  Class-9/School-Papers/         (edudel/KVS worksheets — single-digit folder retained)
 ICSE/
-  Class-08/
-    School-Papers/
-      2019/        (History & Civics Sample — Byju's)
-      2024-25/     (Physics Question Bank — Stewart School)
-  Class-09/
-    School-Papers/
-      2018/        (Mathematics Sample — TopperLearning)
-      2019/        (English Sample — Byju's; Mixed Subjects — SimplyCoding)
-      2024-25/     (Chemistry Worksheet — GHS Allahabad; Geography Sample — Byju's)
-      2025/        (Mixed Subjects Term II — MHS Kanpur)
-  Class-10/
-    2014–2026/     (previous-year board exam papers)
+  Class-08/School-Papers/        (Byju's, Stewart School)
+  Class-09/School-Papers/        (TopperLearning, Byju's, SimplyCoding, GHS Allahabad, MHS Kanpur)
+  Class-10/                      (previous-year board papers 2014–2026)
 State-Boards/
-  Kerala/Class-06/School-Papers/2024-25/   (English, Hindi, Maths EM, Science EM, SST EM — First Term)
+  Kerala/Class-06/School-Papers/2024-25/   (First Term papers — Kerala SCERT)
   Karnataka/Class-07/School-Papers/2024-25/ (Maths Model Paper — Karnataka DERT)
 Olympiads/
-  SOF/Class-07, Class-08/        (Science Olympiad NSO)
-  ISTSE/Class-06, Class-07/      (Mixed Subjects Sample)
   Arifinkidz/Class-06/           (Science Olympiad SSO)
+  ISTSE/Class-06, Class-07/      (Mixed Subjects Sample)
   ISWK/Class-09/                 (Computer Science Olympiad ICSO)
+  SOF/Class-07, Class-08/        (Science Olympiad NSO)
 ```
 
 ## Paper Index
@@ -159,6 +138,21 @@ Olympiads/
 | 2026 | ComputerApplication | SQP | [CBSE/Class-10/2026/ComputerApplication_SQP.pdf](CBSE/Class-10/2026/ComputerApplication_SQP.pdf) | ✓ |
 | 2025-26 | Hindi (Course A) | SQP | [CBSE/Class-10/School-Papers/2025-26/Hindi-CourseA-SQP-CBSE.pdf](CBSE/Class-10/School-Papers/2025-26/Hindi-CourseA-SQP-CBSE.pdf) | ✓ |
 
+### CBSE Class 6–9 — KVS / edudel Question Banks (single-digit folders)
+
+| Class | Year | Subject | Type | Source | File Path | Status |
+|-------|------|---------|------|--------|-----------|--------|
+| 6 | 2018-19 | Mathematics | Question Bank | KVS (kumarsir34) | [CBSE/Class-6/School-Papers/2018-19/Mathematics_QuestionBank.pdf](CBSE/Class-6/School-Papers/2018-19/Mathematics_QuestionBank.pdf) | ✓ |
+| 6 | 2025-26 | Science | Half-Yearly QP | KVS (S3waas gov) | [CBSE/Class-6/School-Papers/2025-26/Science_HalfYearly_QP.pdf](CBSE/Class-6/School-Papers/2025-26/Science_HalfYearly_QP.pdf) | ✓ |
+| 7 | 2017-18 | Science | Sample QP | KVS Hyderabad | [CBSE/Class-7/School-Papers/2017-18/Science_Sample_QP.pdf](CBSE/Class-7/School-Papers/2017-18/Science_Sample_QP.pdf) | ✓ |
+| 7 | 2018-19 | Mathematics | Question Bank | KVS (kumarsir34) | [CBSE/Class-7/School-Papers/2018-19/Mathematics_QuestionBank.pdf](CBSE/Class-7/School-Papers/2018-19/Mathematics_QuestionBank.pdf) | ✓ |
+| 8 | 2018-19 | Mathematics | Question Bank | KVS (kumarsir34) | [CBSE/Class-8/School-Papers/2018-19/Mathematics_QuestionBank.pdf](CBSE/Class-8/School-Papers/2018-19/Mathematics_QuestionBank.pdf) | ✓ |
+| 9 | 2015-16 | Mathematics | Worksheet | edudel.nic.in | [CBSE/Class-9/School-Papers/2015-16/Mathematics_Worksheet_QP.pdf](CBSE/Class-9/School-Papers/2015-16/Mathematics_Worksheet_QP.pdf) | ✓ |
+| 9 | 2018-19 | Science | Sample QP | edudel.nic.in | [CBSE/Class-9/School-Papers/2018-19/Science_Sample_QP.pdf](CBSE/Class-9/School-Papers/2018-19/Science_Sample_QP.pdf) | ✓ |
+| 9 | 2023 | Mathematics | Sample QP | KVS | [CBSE/Class-9/School-Papers/2023/Mathematics_Sample_QP.pdf](CBSE/Class-9/School-Papers/2023/Mathematics_Sample_QP.pdf) | ✓ |
+| 9 | 2023-24 | Mathematics | QP | edudel DoE | [CBSE/Class-9/School-Papers/2023-24/Mathematics_QP.pdf](CBSE/Class-9/School-Papers/2023-24/Mathematics_QP.pdf) | ✓ |
+| 9 | 2023-24 | Science | QP | KVS Lucknow | [CBSE/Class-9/School-Papers/2023-24/Science_QP.pdf](CBSE/Class-9/School-Papers/2023-24/Science_QP.pdf) | ✓ |
+
 ### ICSE Class 8 — School-Papers
 
 | Year | Subject | Type | School / Source | File Path | Status |
@@ -213,8 +207,8 @@ Olympiads/
 
 | Class | Subject | Type | Organisation | File Path | Status |
 |-------|---------|------|--------------|-----------|--------|
-| 6 | Mixed Subjects | Sample | ISTSE | [Olympiads/ISTSE/Class-06/Mixed-Subjects_ISTSE-Sample.pdf](Olympiads/ISTSE/Class-06/Mixed-Subjects_ISTSE-Sample.pdf) | ✓ |
 | 6 | Science | Olympiad (SSO) | Arifinkidz | [Olympiads/Arifinkidz/Class-06/Science_Olympiad_Arifinkidz.pdf](Olympiads/Arifinkidz/Class-06/Science_Olympiad_Arifinkidz.pdf) | ✓ |
+| 6 | Mixed Subjects | Sample | ISTSE | [Olympiads/ISTSE/Class-06/Mixed-Subjects_ISTSE-Sample.pdf](Olympiads/ISTSE/Class-06/Mixed-Subjects_ISTSE-Sample.pdf) | ✓ |
 | 7 | Mixed Subjects | Sample | ISTSE | [Olympiads/ISTSE/Class-07/Mixed-Subjects_ISTSE-Sample.pdf](Olympiads/ISTSE/Class-07/Mixed-Subjects_ISTSE-Sample.pdf) | ✓ |
 | 7 | Science | Olympiad (NSO) | SOF | [Olympiads/SOF/Class-07/Science_Olympiad_SOF-NSO.pdf](Olympiads/SOF/Class-07/Science_Olympiad_SOF-NSO.pdf) | ✓ |
 | 8 | Science | Olympiad (NSO) | SOF | [Olympiads/SOF/Class-08/Science_Olympiad_SOF-NSO.pdf](Olympiads/SOF/Class-08/Science_Olympiad_SOF-NSO.pdf) | ✓ |
@@ -224,6 +218,7 @@ Olympiads/
 - Only PDFs from official/free sources are included. No logins, paywalls, or portals bypassed.
 - All files verified: valid PDF header, >10 KB, class/subject/year confirmed from content.
 - Olympiad papers are stored separately under `Olympiads/<Org>/Class-NN/` (not School-Papers).
+- Single-digit class folders (`Class-6`, `Class-7`, etc.) contain KVS/edudel question banks and are retained alongside `Class-06` etc.
 - See [SOURCES.md](SOURCES.md) for original download URLs.
 - See [SCHOOLS.md](SCHOOLS.md) for every school/site visited.
 - See [MISSING.md](MISSING.md) for papers that could not be found.
