@@ -11,13 +11,13 @@ Free Indian school previous-year, sample, and school-level question papers for *
 
 | Board | Class 6 | Class 7 | Class 8 | Class 9 | Class 10 | Total |
 |-------|:-------:|:-------:|:-------:|:-------:|:--------:|:-----:|
-| CBSE  | 9 | 3 | 3 | 5 | 46 | 66 |
-| ICSE  | — | — | 2 | 6 | 11 | 19 |
-| State | 5 | 1 | — | — | — | 6 |
+| CBSE  | 10 | 4 | 4 | 10 | 44 | 72 |
+| ICSE  | —  | —  | 2  | 6  | 11 | 19 |
+| State | 5  | 1  | —  | —  | —  | 6  |
 | Olympiads | 2 | 2 | 1 | 1 | — | 6 |
-| **Total** | **16** | **6** | **6** | **12** | **57** | **97** |
+| **Total** | **17** | **7** | **7** | **17** | **55** | **103** |
 
-> Olympiad papers are counted separately in their own row. CBSE counts include school papers only; Olympiads are listed under `Olympiads/`.
+> Olympiad papers are counted separately in their own row. CBSE counts combine `Class-0N` school papers with the single-digit `Class-N` KVS/edudel folders.
 
 ## Folder Structure
 ```
